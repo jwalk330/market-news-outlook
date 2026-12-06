@@ -7,6 +7,10 @@ from pathlib import Path
 from . import DISCLAIMER
 
 
+SIGNAL_LABELS = {"direct": "direct news", "read_through": "read-through", "earnings_drift": "earnings drift",
+                 "earnings_in_window": "earnings inside horizon"}
+
+
 def build_summary(predictions: list[dict], key_risks: list[str], watch_next: list[str]) -> dict:
     def brief(p):
         return {"ticker": p["ticker"], "company": p["company"], "confidence": p["confidence"], "horizon": p["horizon"],
@@ -19,6 +23,11 @@ def build_summary(predictions: list[dict], key_risks: list[str], watch_next: lis
         "top_down": [brief(p) for p in sorted(downs, key=lambda p: -p["confidence"])[:3]],
         "key_risks": key_risks[:5],
         "watch_next": watch_next[:5],
+        "upcoming_earnings": sorted(
+            ({"ticker": p["ticker"], "date": p["next_earnings"]} for p in predictions if p.get("next_earnings")),
+            key=lambda x: x["date"])[:8],
+        "drift_candidates": [p["ticker"] for p in predictions if "earnings_drift" in p.get("signals", [])],
+        "read_through": [p["ticker"] for p in predictions if "read_through" in p.get("signals", []) and p["direction"] != "NEUTRAL"],
     }
 
 
@@ -47,7 +56,14 @@ def render_markdown(rep: dict) -> str:
     L += ["", "**Top DOWN outlooks**", ""]
     L += [f"- **{p['ticker']}** · {p['confidence']}/100 · {p['horizon']} — {p['headline']}" for p in s["top_down"]] or ["- None: no ticker cleared the evidence bar."]
     L += ["", "**Key risks**", ""] + [f"- {r}" for r in s["key_risks"]]
-    L += ["", "**What to watch next**", ""] + [f"- {w}" for w in s["watch_next"]] + [""]
+    L += ["", "**What to watch next**", ""] + [f"- {w}" for w in s["watch_next"]]
+    if s.get("upcoming_earnings"):
+        L += [f"- Earnings dates: " + ", ".join(f"{e['ticker']} {e['date']}" for e in s["upcoming_earnings"])]
+    if s.get("drift_candidates"):
+        L += [f"- Possible post-earnings drift: {', '.join(s['drift_candidates'])}"]
+    if s.get("read_through"):
+        L += [f"- Read-through calls (second-order effects): {', '.join(s['read_through'])}"]
+    L += [""]
 
     t = rep["track_record"]
     L += ["## Prediction track record", ""]
@@ -57,6 +73,11 @@ def render_markdown(rep: dict) -> str:
         for b in t["by_confidence_band"]:
             L.append(f"| {b['band']} | {b['n']} | {b['hits']} | {'—' if b['hit_rate'] is None else str(b['hit_rate']) + '%'} |")
         L.append("")
+        sig_rows = [(k, v) for k, v in t.get("by_signal", {}).items() if v["n"]]
+        if sig_rows:
+            L += ["| Signal | Graded | Hit rate |", "|---|---:|---:|"]
+            L += [f"| {SIGNAL_LABELS.get(k, k)} | {v['n']} | {v['hit_rate']}% |" for k, v in sig_rows]
+            L.append("")
     else:
         L += [f"No predictions graded yet ({t['open']} open). Hit rates appear once horizons pass.", ""]
     if rep["graded_this_run"]:
@@ -83,6 +104,10 @@ def render_markdown(rep: dict) -> str:
         if p.get("neutral_reason"):
             note = f" The model leaned {p['model_direction']}." if p.get("model_direction") not in (None, "NEUTRAL") else ""
             L.append(f"*NEUTRAL because: {p['neutral_reason']}.{note}*  ")
+        if p.get("signals"):
+            L.append("Signals: " + ", ".join(SIGNAL_LABELS.get(x, x) for x in p["signals"]) + "  ")
+        for n in p.get("signal_notes", []):
+            L.append(f"*{n}*  ")
         sc = p["scores"]
         if sc:
             L.append(f"Scores — strength {sc['news_strength']}, source quality {sc['source_quality']}, recency {sc['recency']}, "
@@ -97,7 +122,8 @@ def render_markdown(rep: dict) -> str:
             L.append("**Evidence**")
             L.append("")
             for e in p["evidence"]:
-                L.append(f"- [{e['headline']}]({e['url']}) — {e['source']}, {e['published_date']} "
+                rt = f"**Read-through ({e['relationship']} of {e['related_to']}):** " if e.get("derived") else ""
+                L.append(f"- {rt}[{e['headline']}]({e['url']}) — {e['source']}, {e['published_date']} "
                          f"· {e['catalyst_type']} · {e['sentiment']}. {e['why']}")
             L.append("")
         if p["bear_case"]:
@@ -116,7 +142,11 @@ def render_markdown(rep: dict) -> str:
           "News from the Perplexity Sonar API (last 7 days, URL and date required, URL must match a retrieved source). "
           "Claude tags and ranks; confidence is computed in code from news strength, source quality, recency, "
           "agreement across sources, and a penalty when the recent price move already reflects the news. "
-          "Thin, mixed or single-source evidence is reported as NEUTRAL.", "",
+          "Thin, mixed or single-source evidence is reported as NEUTRAL. Extra signals: read-through to suppliers, "
+          "customers and competitors (capped confidence when it is the only evidence), a bonus for large earnings "
+          "surprises with a small price reaction so far (post-earnings drift), and a discount when earnings fall "
+          "inside the horizon.", "",
+          f"- Read-through: {json.dumps(m.get('readthrough_log', {}))}",
           f"- Pull: {json.dumps(m['pull_log'])}",
           f"- Organize: {json.dumps(m['organize_log'])}",
           f"- Guardrail removals: {m['guardrail_removals']}",

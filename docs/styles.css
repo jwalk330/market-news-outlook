@@ -127,3 +127,9 @@ summary { cursor: pointer; font-weight: 600; font-size: 14px; min-height: 28px; 
 @media (max-width: 360px) {
   .summary .two { grid-template-columns: 1fr; }
 }
+
+.tag.sig { font-weight: 600; }
+.tag.sig.read_through { color: var(--accent); }
+.tag.sig.earnings_drift { color: var(--up); }
+.tag.sig.earnings_in_window { color: var(--warn-text); background: var(--warn-bg); }
+.rt { color: var(--accent); font-weight: 600; margin-bottom: 2px; }

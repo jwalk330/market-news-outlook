@@ -11,6 +11,8 @@ import json
 CATALYSTS = ["earnings", "guidance", "analyst", "macro", "regulatory", "product", "supply_chain",
              "insider_institutional", "legal", "m&a", "other"]
 
+SURPRISES = ["none", "small_beat", "large_beat", "small_miss", "large_miss"]
+
 ORGANIZE_SCHEMA = {
     "type": "object",
     "properties": {
@@ -29,9 +31,10 @@ ORGANIZE_SCHEMA = {
                     "time_sensitivity": {"type": "string", "enum": ["immediate", "days", "weeks"]},
                     "source_quality": {"type": "string", "enum": ["high", "medium", "low"]},
                     "key_fact": {"type": "string"},
+                    "surprise": {"type": "string", "enum": SURPRISES},
                 },
                 "required": ["id", "keep", "drop_reason", "tickers", "sector", "catalyst_type", "sentiment",
-                             "time_sensitivity", "source_quality", "key_fact"],
+                             "time_sensitivity", "source_quality", "key_fact", "surprise"],
                 "additionalProperties": False,
             },
         },
@@ -56,6 +59,9 @@ For each item:
 - source_quality: high = major wire/financial press/regulatory filing; medium = established trade or
   financial site; low = blogs, aggregators, press-release mills, unknown sites.
 - key_fact: one plain sentence stating the fact, with numbers when the item has them. Add nothing the item does not say.
+- surprise: only for earnings or guidance items, how results or guidance compared with expectations
+  as the item states it (large = clearly described as well above/below estimates, a big guidance raise or cut,
+  or a double-digit % gap). "none" if the item is not about results/guidance or gives no comparison.
 Return every item id you were given, exactly once."""
 
 
@@ -119,6 +125,7 @@ def organize(topic: str, items: list[dict], llm, settings: dict) -> tuple[list[d
             "time_sensitivity": tag["time_sensitivity"],
             "source_quality": tag["source_quality"],
             "key_fact": tag.get("key_fact") or src["headline"],
+            "surprise": tag.get("surprise", "none") if tag["catalyst_type"] in ("earnings", "guidance") else "none",
         })
         organized.append(merged)
     log["missing_from_claude"] = len(by_id) - len(seen)

@@ -1,5 +1,5 @@
 // Service worker: app shell cached for offline use; report data fetched fresh when online.
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const SHELL_FILES = [

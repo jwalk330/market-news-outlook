@@ -145,6 +145,8 @@
     app.append(list);
   }
 
+  const SIGNALS = { read_through: "Read-through", earnings_drift: "Earnings drift", earnings_in_window: "Earnings in window" };
+
   // ---------- report view ----------
   function confBar(conf, dir) {
     return el("div", { class: "conf", role: "meter", "aria-valuemin": "0", "aria-valuemax": "100", "aria-valuenow": String(conf), "aria-label": `Confidence ${conf} of 100` },
@@ -158,6 +160,7 @@
     const ev = (p.evidence || []).map((e) => {
       const href = safeUrl(e.url);
       return el("li", {},
+        e.derived ? el("div", { class: "small rt", text: `Read-through: ${e.relationship} of ${e.related_to}` }) : null,
         href ? el("a", { href, target: "_blank", rel: "noopener noreferrer nofollow", text: e.headline }) : el("span", { text: e.headline }),
         el("div", { class: "muted small", text: `${e.source} · ${e.published_date} · ${e.catalyst_type} · ${e.sentiment}` }),
         e.why ? el("div", { class: "small", text: e.why }) : null);
@@ -167,10 +170,13 @@
       el("div", { class: "row" },
         el("span", { class: "ticker", text: p.ticker }),
         el("span", { class: `dir ${dir.toLowerCase()}`, text: `${arrow} ${dir}` }),
-        el("span", { class: "tag", text: p.horizon })),
+        el("span", { class: "tag", text: p.horizon }),
+        (p.signals || []).filter((s) => SIGNALS[s]).map((s) => el("span", { class: `tag sig ${s}`, text: SIGNALS[s] }))),
       p.company && p.company !== p.ticker ? el("div", { class: "muted small", text: `${p.company} · ${p.sector}` }) : null,
       confBar(p.confidence, dir),
       el("div", { class: "muted small", text: `Price ${p.price == null ? "n/a" : p.price.toFixed(2)} · 1d ${pct(m["1d"])} · 5d ${pct(m["5d"])} · 1m ${pct(m["1m"])}` }),
+      p.next_earnings ? el("div", { class: "muted small", text: `Next earnings ${p.next_earnings}` }) : null,
+      (p.signal_notes || []).map((n) => el("p", { class: "small note", text: n })),
       p.neutral_reason ? el("p", { class: "small note", text: `Neutral because ${p.neutral_reason}.` }) : null,
       p.thesis ? el("p", { text: p.thesis }) : null,
       ev.length ? el("details", { open: dir !== "NEUTRAL" ? "" : null },
@@ -201,7 +207,9 @@
         el("div", {}, el("h3", { class: "down-text", text: "▼ Top DOWN" }),
           s.top_down.length ? el("ol", {}, s.top_down.map((p) => el("li", {}, el("strong", { text: p.ticker }), ` ${p.confidence}/100 · ${p.horizon}`))) : el("p", { class: "muted small", text: "None cleared the bar." }))),
       listBlock("Key risks", s.key_risks),
-      listBlock("What to watch next", s.watch_next));
+      listBlock("What to watch next", s.watch_next),
+      s.upcoming_earnings && s.upcoming_earnings.length
+        ? listBlock("Upcoming earnings", s.upcoming_earnings.map((e) => `${e.ticker} · ${fmtDate(e.date)}`)) : null);
     app.append(sumCard);
 
     const preds = rep.predictions || [];

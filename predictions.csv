@@ -1,1 +1,1 @@
-id,date,topic,ticker,direction,horizon,confidence,entry_price,due_date,status,exit_date,exit_price,return_pct,hit
+id,date,topic,ticker,direction,horizon,confidence,entry_price,due_date,status,exit_date,exit_price,return_pct,hit,signals

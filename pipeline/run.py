@@ -3,7 +3,7 @@
 Order of work for each topic:
   0. grade older predictions whose horizon has passed
   1. PULL news (Perplexity) + prices (yfinance)
-  2. ORGANIZE (Claude)
+  2. ORGANIZE (Claude) + READ-THROUGH to related companies (Claude)
   3. RANK + write-up (Claude, scored in code)
   4. FORMAT/OUTPUT report .md/.json, PWA data, predictions.csv, usage log
 """
@@ -26,6 +26,7 @@ from .organize import group_by_ticker, organize
 from .prices import MockPrices, YFinancePrices, get_snapshots
 from .pull import PerplexityClient, RawResponse, pull_news
 from .rank import rank, select_tickers
+from .readthrough import find_readthrough
 from .report import build_summary, write_outputs
 from .tracking import append_predictions, grade, read_predictions, stats, write_predictions
 from .util import REPO_ROOT, load_settings, load_topics, parse_ticker_list, slugify, today_eastern
@@ -112,8 +113,15 @@ def run_topic(topic: str, *, root: Path, dry_run: bool, run_date: dt.date, setti
     print(f"[organize] {org_log}")
     groups = group_by_ticker(organized)
 
-    # 1b. prices for the tickers we will rank
-    tickers = select_tickers(groups, forced, settings["prices"]["max_tickers"])
+    # 2b. read-through: related companies affected by the news (theme topics only)
+    derived, rt_log = ({}, {"skipped": "ticker-list topic"}) if forced else find_readthrough(topic, organized, groups, llm, settings)
+    print(f"[readthrough] {rt_log}")
+
+    # 1b. prices for the tickers we will rank (direct coverage first, then read-through)
+    tickers = select_tickers(groups, forced, max(1, settings["prices"]["max_tickers"] - len(derived)))
+    for t, items_ in derived.items():
+        groups[t] = items_
+        tickers.append(t)
     snapshots = get_snapshots(prices, tickers, run_date)
     print(f"[prices] {len(snapshots)} tickers: {', '.join(tickers)}")
 
@@ -152,6 +160,7 @@ def run_topic(topic: str, *, root: Path, dry_run: bool, run_date: dt.date, setti
         "run_meta": {
             "pull_log": pull_log,
             "organize_log": org_log,
+            "readthrough_log": rt_log,
             "guardrail_removals": counter.get("removed", 0),
             "usage": budget.summary(),
             "model": getattr(llm, "model", "?"),

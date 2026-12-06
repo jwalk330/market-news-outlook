@@ -74,7 +74,7 @@ def test_grading_and_tracking(dry):
 
 def test_usage_logged_and_within_cap(dry):
     u = dry["json"]["run_meta"]["usage"]
-    assert u["calls"]["claude"] <= 2 and u["calls"]["perplexity"] <= 6
+    assert u["calls"]["claude"] <= 3 and u["calls"]["perplexity"] <= 6
     assert u["est_cost_usd"] < u["cap_usd"]
 
 
@@ -161,3 +161,49 @@ def test_grading_rules():
         assert (g["hit"] == "1") == expected
     st = stats(rows, settings)
     assert st["overall"]["n"] == 3 and len(st["by_confidence_band"]) == 4
+
+
+# ---------------------------------------------------------------- new signals
+def test_readthrough_in_dry_run(dry):
+    rep = dry["json"]
+    log = rep["run_meta"]["readthrough_log"]
+    assert log["rejected"] >= 1 and "FAKE" not in log["tickers"]  # cites a non-existent item
+    rt = [p for p in rep["predictions"] if "read_through" in p["signals"]]
+    assert rt
+    for p in rt:
+        assert p["ticker"] in log["tickers"]
+        assert all(e["derived"] and e["url"].startswith("https://") for e in p["evidence"])
+        if "direct" not in p["signals"]:
+            assert p["confidence"] <= 65
+
+
+def test_signals_logged_in_csv(dry):
+    rows = [r for r in csv.DictReader(open(dry["root"] / "predictions.csv")) if r["topic"] == "ai-chips"]
+    assert any("read_through" in r["signals"] for r in rows)
+    assert "by_signal" in dry["json"]["track_record"]
+
+
+def _drift_case(chg_5d, next_earnings=None):
+    settings = load_settings()
+    items = [dict(_item("N1", "positive", "reuters"), surprise="large_beat"),
+             dict(_item("N2", "positive", "cnbc"), surprise="large_beat")]
+    for i in items:
+        i["derived"] = False
+    raw = {"tickers": [{"ticker": "AAA", "company": "x", "sector": "s", "direction": "UP", "horizon": "1m",
+                        "news_strength": 80, "source_quality": 80, "agreement": 80, "thesis": "", "bear_case": "",
+                        "invalidation": "", "evidence": [{"item_id": "N1", "why": ""}, {"item_id": "N2", "why": ""}]}]}
+    snap = {"AAA": {"price": 10, "chg_5d_pct": chg_5d, "chg_1m_pct": chg_5d, "next_earnings": next_earnings}}
+    return score(raw, {"AAA": items}, snap, settings, dt.date(2026, 12, 4))[0]
+
+
+def test_earnings_drift_bonus_only_when_reaction_small():
+    small, big = _drift_case(1.0), _drift_case(12.0)
+    assert "earnings_drift" in small["signals"] and "earnings_drift" not in big["signals"]
+    assert small["confidence"] > big["confidence"]
+
+
+def test_earnings_inside_horizon_discounts():
+    clear = _drift_case(1.0)
+    event = _drift_case(1.0, next_earnings="2026-12-15")
+    assert "earnings_in_window" in event["signals"]
+    assert event["confidence"] < clear["confidence"]

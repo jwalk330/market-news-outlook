@@ -14,7 +14,7 @@ import datetime as dt
 import json
 import math
 
-from .util import clamp, parse_date
+from .util import add_trading_days, clamp, parse_date
 
 DIRECTIONS = ["UP", "DOWN", "NEUTRAL"]
 HORIZONS = ["1d", "1w", "1m"]
@@ -95,7 +95,18 @@ For every ticker listed, return one entry:
 - invalidation: concrete events or observations that would show the call is wrong.
 Also return sector-level outlooks, the key risks to all calls, and what to watch next
 (scheduled events mentioned in the news, such as earnings dates or data releases).
-Scores are inputs to a formula; be calibrated rather than generous."""
+Scores are inputs to a formula; be calibrated rather than generous.
+
+Two patterns deserve attention:
+- Earnings drift: items carry "surprise". After a large beat or miss, prices often keep drifting the
+  same way for weeks when the initial reaction was small. If the surprise is large and the recent move
+  is small or opposite, a 1m horizon in the surprise direction is reasonable; if the price already moved
+  hard, say so.
+- Read-through: items marked "derived": true are second-order effects (supplier, customer, competitor)
+  of news about another company. They are weaker evidence than direct news; score news_strength and
+  agreement for them conservatively, and name the relationship in the thesis.
+Each ticker's "next_earnings" (if any) is a scheduled event; mention it in watch_next and in
+invalidation when it falls inside the horizon."""
 
 
 def select_tickers(groups: dict[str, list[dict]], forced: list[str] | None, max_tickers: int) -> list[str]:
@@ -113,8 +124,11 @@ def build_prompt(topic: str, tickers: list[str], groups: dict, snapshots: dict, 
             "ticker": t,
             "price": snapshots.get(t),
             "items": [
-                {k: it[k] for k in ("id", "published_date", "source", "source_quality", "catalyst_type",
-                                    "sentiment", "time_sensitivity", "key_fact")}
+                {**{k: it[k] for k in ("id", "published_date", "source", "source_quality", "catalyst_type",
+                                       "sentiment", "time_sensitivity", "key_fact")},
+                 "surprise": it.get("surprise", "none"),
+                 **({"derived": True, "relationship": it.get("relationship"), "related_to": it.get("related_to")}
+                    if it.get("derived") else {})}
                 for it in groups.get(t, [])
             ],
         })
@@ -166,7 +180,9 @@ def score(raw: dict, groups: dict, snapshots: dict, settings: dict, run_date: dt
                     "item_id": it["id"], "why": ev.get("why", ""), "url": it["url"], "source": it["source"],
                     "published_date": it["published_date"], "headline": it["headline"],
                     "catalyst_type": it["catalyst_type"], "sentiment": it["sentiment"],
-                    "source_quality": it["source_quality"],
+                    "source_quality": it["source_quality"], "surprise": it.get("surprise", "none"),
+                    "derived": bool(it.get("derived")), "relationship": it.get("relationship"),
+                    "related_to": it.get("related_to"),
                 })
         direction = r["direction"] if r.get("direction") in DIRECTIONS else "NEUTRAL"
         horizon = r["horizon"] if r.get("horizon") in HORIZONS else "1w"
@@ -177,6 +193,35 @@ def score(raw: dict, groups: dict, snapshots: dict, settings: dict, run_date: dt
         priced, move = _priced_in(direction, horizon, snapshots.get(t), cfg)
         base = w["news_strength"] * s_strength + w["source_quality"] * s_quality + w["recency"] * s_recency + w["agreement"] * s_agree
         conf = base * (1 - cfg["priced_in_penalty"] * priced / 100)
+        snap = snapshots.get(t) or {}
+
+        # Signals: which idea(s) this call rests on (tracked separately in predictions.csv).
+        signals, notes = [], []
+        if any(not e["derived"] for e in evidence):
+            signals.append("direct")
+        if any(e["derived"] for e in evidence):
+            signals.append("read_through")
+            if "direct" not in signals:
+                conf = min(conf, settings.get("readthrough", {}).get("max_confidence", 65))
+        drift_cfg = cfg.get("earnings_drift", {})
+        want = {"UP": "large_beat", "DOWN": "large_miss"}.get(direction)
+        surprises = [e for e in evidence if want and e["surprise"] == want and not e["derived"]]
+        if surprises and drift_cfg.get("enabled", True):
+            age = max((run_date - (parse_date(e["published_date"]) or run_date)).days for e in surprises)
+            reaction = snap.get("chg_5d_pct") if age <= 7 else snap.get("chg_1m_pct")
+            if reaction is not None:
+                in_dir = reaction if direction == "UP" else -reaction
+                if in_dir < drift_cfg.get("max_reaction_pct", 4.0):
+                    conf += drift_cfg.get("bonus", 6)
+                    signals.append("earnings_drift")
+                    notes.append(f"Large earnings {'beat' if direction == 'UP' else 'miss'} with only a "
+                                 f"{reaction:+.1f}% price reaction so far (possible post-earnings drift).")
+        due = add_trading_days(run_date, int(settings["grading"]["horizon_trading_days"][horizon]))
+        ne = parse_date(snap.get("next_earnings"))
+        if ne and run_date <= ne <= due:
+            conf *= cfg.get("event_in_window_factor", 0.9)
+            signals.append("earnings_in_window")
+            notes.append(f"Earnings scheduled {ne.isoformat()}, inside this horizon: the result can swamp this week's news.")
         conf = clamp(conf, 0, cfg["max_confidence"])
 
         n_sources = len({e["source"].lower() for e in evidence})
@@ -199,7 +244,6 @@ def score(raw: dict, groups: dict, snapshots: dict, settings: dict, run_date: dt
             direction = "NEUTRAL"
             conf = min(conf, cfg["neutral_max_confidence"])
 
-        snap = snapshots.get(t) or {}
         results.append({
             "ticker": t,
             "company": r.get("company") or t,
@@ -209,6 +253,9 @@ def score(raw: dict, groups: dict, snapshots: dict, settings: dict, run_date: dt
             "neutral_reason": neutral_reason,
             "horizon": horizon,
             "confidence": int(round(conf)),
+            "signals": signals,
+            "signal_notes": notes,
+            "next_earnings": snap.get("next_earnings"),
             "scores": {
                 "news_strength": round(s_strength), "source_quality": round(s_quality),
                 "recency": round(s_recency), "agreement": round(s_agree), "priced_in": round(priced),
@@ -230,7 +277,8 @@ def score(raw: dict, groups: dict, snapshots: dict, settings: dict, run_date: dt
             results.append({
                 "ticker": t, "company": t, "sector": (groups.get(t) or [{}])[0].get("sector", "Other"),
                 "direction": "NEUTRAL", "model_direction": None, "neutral_reason": "not ranked by the model",
-                "horizon": "1w", "confidence": 0, "scores": {}, "price": snap.get("price"),
+                "horizon": "1w", "confidence": 0, "scores": {}, "signals": [], "signal_notes": [],
+                "next_earnings": snap.get("next_earnings"), "price": snap.get("price"),
                 "price_as_of": snap.get("as_of"),
                 "recent_move_pct": {"1d": snap.get("chg_1d_pct"), "5d": snap.get("chg_5d_pct"), "1m": snap.get("chg_1m_pct")},
                 "thesis": "", "evidence": [], "bear_case": "", "invalidation": "",

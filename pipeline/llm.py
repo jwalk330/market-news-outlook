@@ -107,6 +107,18 @@ def _catalyst(text: str, fallback: str) -> str:
     return {"supply_chain_product": "product", "insider_institutional": "insider_institutional"}.get(fallback, "other")
 
 
+def _surprise(text: str) -> str:
+    t = text.lower()
+    if not any(w in t for w in ("earnings", "revenue", "eps", "guid", "outlook")):
+        return "none"
+    big = any(w in t for w in ("record", "raised", "well above", "far below", "warned"))
+    if any(w in t for w in ("beat", "above", "raised")):
+        return "large_beat" if big else "small_beat"
+    if any(w in t for w in ("miss", "below", "cut", "warned")):
+        return "large_miss" if big else "small_miss"
+    return "none"
+
+
 class MockLLM:
     """Stands in for Claude in dry runs. Uses the structured `context`, not the prompt text."""
 
@@ -118,7 +130,12 @@ class MockLLM:
     def run(self, step: str, system: str, user: str, schema: dict, context: dict | None = None) -> dict:
         self.budget.check("claude")
         context = context or {}
-        out = self._organize(context) if step == "organize" else self._rank(context)
+        if step == "organize":
+            out = self._organize(context)
+        elif step == "readthrough":
+            out = self._readthrough(context)
+        else:
+            out = self._rank(context)
         # Rough token estimate so the usage log and cost cap are exercised.
         self.budget.record("claude", f"{step} (mock)", len(system + user) // 4, len(json.dumps(out)) // 4, {"model": "mock"})
         return out
@@ -139,8 +156,26 @@ class MockLLM:
                 "time_sensitivity": "days",
                 "source_quality": _QUALITY.get(it["domain"], "low"),
                 "key_fact": it["headline"],
+                "surprise": _surprise(text),
             })
         return {"items": out, "notes": "mock organize"}
+
+    _LINKS = {"NVDA": ("SMCI", "Super Micro Computer", "customer"), "AVGO": ("ANET", "Arista Networks", "customer"),
+              "MU": ("AMAT", "Applied Materials", "supplier"), "INTC": ("ASML", "ASML Holding", "supplier")}
+
+    def _readthrough(self, ctx: dict) -> dict:
+        links, seen = [], set()
+        for it in ctx["items"]:
+            for t in it["tickers"]:
+                if t in self._LINKS and t not in seen:
+                    seen.add(t)
+                    rel, name, kind = self._LINKS[t]
+                    links.append({"ticker": rel, "company": name, "relationship": kind, "related_to": t,
+                                  "effect": it["sentiment"], "item_ids": [i["id"] for i in ctx["items"] if t in i["tickers"] and i["sentiment"] == it["sentiment"]],
+                                  "rationale": f"Mock: {name} is a {kind} of {t}."})
+        links.append({"ticker": "FAKE", "company": "Invented", "relationship": "supplier", "related_to": "NVDA",
+                      "effect": "positive", "item_ids": ["N999"], "rationale": "Mock: cites a non-existent item; must be rejected."})
+        return {"links": links}
 
     def _rank(self, ctx: dict) -> dict:
         rows = []
@@ -159,7 +194,7 @@ class MockLLM:
                 "company": ticker,
                 "sector": sector,
                 "direction": direction,
-                "horizon": "1w",
+                "horizon": "1m" if any(i.get("surprise", "none").startswith("large") for i in support) else "1w",
                 "news_strength": min(95, 25 + 15 * len(support)),
                 "source_quality": round(sum(q[i["source_quality"]] for i in items) / max(n, 1)),
                 "agreement": round(100 * max(len(pos), len(neg)) / max(n, 1)),

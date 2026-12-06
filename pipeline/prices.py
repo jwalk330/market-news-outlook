@@ -62,6 +62,21 @@ class YFinancePrices:
         return closes[0] if closes else None
 
 
+    def next_earnings(self, ticker: str, as_of: dt.date) -> str | None:
+        """Next scheduled earnings date (ISO) if Yahoo has one within 45 days, else None."""
+        try:
+            cal = self.yf.Ticker(ticker).calendar or {}
+        except Exception as exc:
+            print(f"[calendar] {ticker}: {type(exc).__name__}")
+            return None
+        dates = cal.get("Earnings Date") if isinstance(cal, dict) else None
+        for d in dates or []:
+            d = d.date() if isinstance(d, dt.datetime) else d
+            if isinstance(d, dt.date) and as_of <= d <= as_of + dt.timedelta(days=45):
+                return d.isoformat()
+        return None
+
+
 class MockPrices:
     """Deterministic fake prices (random walk seeded by ticker) for dry runs and tests."""
 
@@ -94,5 +109,15 @@ class MockPrices:
         return None
 
 
+    def next_earnings(self, ticker: str, as_of: dt.date) -> str | None:
+        seed = int(hashlib.sha256(ticker.encode()).hexdigest()[:8], 16)
+        return None if seed % 3 == 0 else (as_of + dt.timedelta(days=3 + seed % 30)).isoformat()
+
+
 def get_snapshots(provider, tickers: list[str], as_of: dt.date) -> dict[str, dict]:
-    return {t: provider.snapshot(t, as_of) for t in tickers}
+    snaps = {}
+    for t in tickers:
+        snap = provider.snapshot(t, as_of)
+        snap["next_earnings"] = provider.next_earnings(t, as_of)
+        snaps[t] = snap
+    return snaps

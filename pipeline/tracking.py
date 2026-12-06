@@ -15,7 +15,7 @@ from pathlib import Path
 from .util import add_trading_days, parse_date
 
 FIELDS = ["id", "date", "topic", "ticker", "direction", "horizon", "confidence", "entry_price",
-          "due_date", "status", "exit_date", "exit_price", "return_pct", "hit"]
+          "due_date", "status", "exit_date", "exit_price", "return_pct", "hit", "signals"]
 
 
 def read_predictions(path: Path) -> list[dict]:
@@ -91,6 +91,7 @@ def append_predictions(rows: list[dict], predictions: list[dict], run_date: dt.d
             "due_date": add_trading_days(run_date, int(days[p["horizon"]])).isoformat(),
             "status": "open",
             "exit_date": "", "exit_price": "", "return_pct": "", "hit": "",
+            "signals": "+".join(p.get("signals") or []),
         })
         added += 1
     return added
@@ -110,11 +111,15 @@ def stats(rows: list[dict], settings: dict) -> dict:
         bands.append({"band": f"{lo}-{hi}", **_rate(in_band)})
     by_dir = {d: _rate([r for r in graded if r["direction"] == d]) for d in ("UP", "DOWN", "NEUTRAL")}
     by_h = {h: _rate([r for r in graded if r["horizon"] == h]) for h in ("1d", "1w", "1m")}
+    # Which idea is working? A call can carry several signals; it counts under each.
+    by_sig = {s: _rate([r for r in graded if s in (r.get("signals") or "").split("+")])
+              for s in ("direct", "read_through", "earnings_drift", "earnings_in_window")}
     return {
         "overall": _rate(graded),
         "by_confidence_band": bands,
         "by_direction": by_dir,
         "by_horizon": by_h,
+        "by_signal": by_sig,
         "open": sum(r.get("status") == "open" for r in rows),
         "total": len(rows),
     }

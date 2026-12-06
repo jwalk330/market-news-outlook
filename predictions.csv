@@ -29,3 +29,6 @@ id,date,topic,ticker,direction,horizon,confidence,entry_price,due_date,status,ex
 2026-12-06-oil-and-energy-PBR,2026-12-06,oil-and-energy,PBR,NEUTRAL,1d,27,16.49,2026-12-07,open,,,,,direct
 2026-12-06-oil-and-energy-YPF,2026-12-06,oil-and-energy,YPF,NEUTRAL,1d,27,33.25,2026-12-07,open,,,,,direct
 2026-12-06-oil-and-energy-RBNE,2026-12-06,oil-and-energy,RBNE,NEUTRAL,1w,25,1.57,2026-12-11,open,,,,,direct
+2026-12-06-aapl-nvda-tsla-TSLA,2026-12-06,aapl-nvda-tsla,TSLA,NEUTRAL,1w,50,410.65,2026-12-11,open,,,,,direct
+2026-12-06-aapl-nvda-tsla-AAPL,2026-12-06,aapl-nvda-tsla,AAPL,NEUTRAL,1w,36,345.87,2026-12-11,open,,,,,direct
+2026-12-06-aapl-nvda-tsla-NVDA,2026-12-06,aapl-nvda-tsla,NVDA,NEUTRAL,1m,35,138.81,2027-01-04,open,,,,,direct

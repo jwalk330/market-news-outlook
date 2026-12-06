@@ -1,0 +1,568 @@
+{
+  "disclaimer": "Informational only. Not financial advice. Predictions are probabilistic and often wrong. Do not trade money you can't afford to lose.",
+  "topic": "AAPL, NVDA, TSLA",
+  "topic_slug": "aapl-nvda-tsla",
+  "date": "2026-12-06",
+  "dry_run": false,
+  "lookback_days": 7,
+  "market_context": "Mega-cap tech is diverging on idiosyncratic news. Nvidia fell 7.8% on Dec. 4 and ~31% over a month amid a late-filing notice, material control weaknesses and a CEO probe tied to China chip diversion, while QQQ rose on Dec. 3. Tesla gave back 3.3% on Dec. 4 after a ~23% merger-speculation rally when its board chair said no SpaceX deal had been reached. Apple drifted 3.5% lower over five days on mixed, incremental news with no scheduled earnings catalyst.",
+  "summary": {
+    "top_up": [],
+    "top_down": [],
+    "key_risks": [
+      "NVDA: scope of the restatement and outcome of the board investigation into the CEO, including potential export-control penalties or leadership changes.",
+      "NVDA: policy swings such as a possible US government equity stake or new China export rules could reverse direction sharply.",
+      "TSLA: binary merger outcome; a signed deal or collapse of talks could move the stock sharply either way.",
+      "Broad market and AI-trade sentiment could overwhelm company-specific news for all three names.",
+      "Source quality: several items come from low-quality aggregators, and some figures (prices, targets) may be imprecise."
+    ],
+    "watch_next": [
+      "NVDA delayed 10-Q filing and details of the restated periods.",
+      "NVDA board investigation findings and any further congressional action on chip diversion to China.",
+      "Any formal announcement on a US government equity stake in Nvidia.",
+      "NVDA dividend payment on Dec. 23 (ex-dividend date Dec. 2 already passed).",
+      "TSLA-SpaceX merger talks: whether a definitive agreement and exchange ratio emerge by year-end, as reported."
+    ],
+    "upcoming_earnings": [],
+    "drift_candidates": [],
+    "read_through": []
+  },
+  "predictions": [
+    {
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
+      "sector": "Autos / EV",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 50,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 55,
+        "source_quality": 70,
+        "recency": 55,
+        "agreement": 30,
+        "priced_in": 0,
+        "base": 50,
+        "independent_sources": 4
+      },
+      "price": 410.65,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -3.32,
+        "5d": 2.66,
+        "1m": 6.61
+      },
+      "thesis": "The shares rallied about 23% from Nov. 20 to Dec. 3 on reports of SpaceX merger talks heading toward a possible year-end agreement. The board chair has since said no agreement has been reached, and the stock fell 3.3% on Dec. 4. With the exchange ratio unresolved, the deal's value impact on Tesla holders is unclear. The valuation is stretched at ~247x adjusted earnings, and positive and negative signals offset each other.",
+      "evidence": [
+        {
+          "item_id": "N022",
+          "why": "WSJ-reported progress toward a possible year-end merger agreement drove the stock to its highest close since July 1.",
+          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html",
+          "source": "Yahoo Finance",
+          "published_date": "2026-12-01",
+          "headline": "Tesla closes at a 5-month high on reports SpaceX merger talks are advancing",
+          "catalyst_type": "m&a",
+          "sentiment": "positive",
+          "source_quality": "high",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N023",
+          "why": "Talks are reported to be for an all-stock merger with the exchange ratio still under negotiation.",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63758851/tesla-stock-moves-higher-whats-going-on-3",
+          "source": "Benzinga",
+          "published_date": "2026-12-01",
+          "headline": "Tesla and SpaceX reported to be in talks on an all-stock merger",
+          "catalyst_type": "m&a",
+          "sentiment": "positive",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N002",
+          "why": "Board chair said no merger agreement has been reached after a ~23% run-up, and noted the ~247x adjusted-earnings valuation.",
+          "url": "https://www.fool.com/investing/2026/12/05/tesla-stock-climbed-about-23-from-nov-20-to-dec-3-here-s-the-price-at-which-i-think-it-s-a-buy/",
+          "source": "The Motley Fool",
+          "published_date": "2026-12-05",
+          "headline": "Tesla board chair says no merger agreement with SpaceX has been reached",
+          "catalyst_type": "m&a",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N009",
+          "why": "Company filing cautions the possible SpaceX merger talks may not lead to a deal.",
+          "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-4-2026/",
+          "source": "Gotrade News",
+          "published_date": "2026-12-04",
+          "headline": "Tesla flat at $424.76 around its annual meeting; filing says SpaceX talks may not produce a deal",
+          "catalyst_type": "m&a",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N003",
+          "why": "Proxy shows Musk's pledged shares fell by 28.5 million, a modest reduction in forced-selling risk but not a near-term catalyst.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-stake-lost-002031790.html",
+          "source": "Yahoo Finance",
+          "published_date": "2026-12-05",
+          "headline": "Elon Musk's Tesla stake has lost $55 billion in value; his pledged shares fell to about 207 million",
+          "catalyst_type": "insider_institutional",
+          "sentiment": "neutral",
+          "source_quality": "high",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "The merger-driven run-up leaves the stock exposed if talks stall. The chair's denial plus the elevated valuation could trigger a further unwind of the speculative premium. Alternatively, a signed agreement at a favorable ratio could extend the rally, so a NEUTRAL call may miss a large move either way.",
+      "invalidation": "A signed merger agreement or definitive terms announced before year-end would argue for UP. A formal end to talks, or an exchange ratio unfavorable to Tesla holders, would argue for DOWN. A decisive break above ~$425 or below ~$390 on deal news would also show the call is wrong.",
+      "rank": 1
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple Inc.",
+      "sector": "Consumer Technology",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 36,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 25,
+        "source_quality": 45,
+        "recency": 50,
+        "agreement": 35,
+        "priced_in": 0,
+        "base": 36,
+        "independent_sources": 5
+      },
+      "price": 345.87,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -0.28,
+        "5d": -3.53,
+        "1m": -1.04
+      },
+      "thesis": "Apple's news flow is mostly incremental and mixed. Positives are analyst reiterations ($380 targets) and encouraging iPhone Duo sell-through data. Negatives are slowing App Store growth, cybersecurity concerns, an iPhone Duo spare-parts shortage, and routine insider sales. The December-quarter guidance of 7-10% growth is already known. The ~3.5% five-day decline looks like drift rather than a reaction to a material new catalyst.",
+      "evidence": [
+        {
+          "item_id": "N013",
+          "why": "Counterpoint data show the iPhone Duo outsold Samsung's Fold8 pair by 37% in week three despite limited supply, a demand positive.",
+          "url": "https://www.investing.com/news/stock-market-news/apples-iphone-duo-closes-in-on-samsungs-fold8-in-early-sales-5064297",
+          "source": "Investing.com",
+          "published_date": "2026-12-03",
+          "headline": "Apple's iPhone Duo closes in on Samsung's Galaxy Z Fold8 in early sales, per Counterpoint",
+          "catalyst_type": "product",
+          "sentiment": "positive",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N005",
+          "why": "High-quality source reports a spare-parts shortage for the iPhone Duo, a supply/service negative of modest scale.",
+          "url": "https://www.forbes.com/sites/ewanspence/2026/12/04/apple-news-headlines-iphone-18-iphone-air-2-homeview-iphone-duo-product-red/",
+          "source": "Forbes",
+          "published_date": "2026-12-04",
+          "headline": "Apple Loop: iPhone Duo spare-parts shortage, HomeView success and iPhone 18 launch timing",
+          "catalyst_type": "product",
+          "sentiment": "neutral",
+          "source_quality": "high",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N011",
+          "why": "Shares fell 1.5% on concerns about slowing App Store growth and cybersecurity.",
+          "url": "https://invezz.com/news/2026/12/03/why-is-apple-stock-falling-today/",
+          "source": "Invezz",
+          "published_date": "2026-12-03",
+          "headline": "Apple shares fall 1.5% as App Store growth slows despite record iPhone revenue",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N016",
+          "why": "December-quarter guidance of 7-10% revenue growth and 45-46% gross margin is already public.",
+          "url": "https://247wallst.com/investing/2026/12/02/apple-stock-is-up-5-months-straight-time-to-take-profits/",
+          "source": "24/7 Wall St.",
+          "published_date": "2026-12-02",
+          "headline": "Apple notches fifth straight monthly gain as analysts trim estimates; December-quarter guidance is 7%-10% revenue growth",
+          "catalyst_type": "guidance",
+          "sentiment": "neutral",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N010",
+          "why": "Evercore reiterated Outperform with a $380 target, though consensus targets (~$347-350) sit near the current price.",
+          "url": "https://price-target.com/2026/12/03/180457/",
+          "source": "Price-Target.com",
+          "published_date": "2026-12-03",
+          "headline": "Evercore ISI reiterates Outperform rating and $380 price target on Apple",
+          "catalyst_type": "analyst",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N004",
+          "why": "General Counsel's sale was under a pre-set 10b5-1 plan, a weak signal.",
+          "url": "https://investing.com/news/insider-trading-news/apple-general-counsel-sells-841530-in-company-stock-93CH-5066208",
+          "source": "Investing.com",
+          "published_date": "2026-12-04",
+          "headline": "Apple general counsel Jennifer Newstead sells $841,530 of Apple stock under a 10b5-1 plan",
+          "catalyst_type": "insider_institutional",
+          "sentiment": "neutral",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Slowing App Store growth and a stock trading below short-term moving averages could extend the downtrend. The average analyst target of ~$347 implies little upside, and supply constraints on the iPhone Duo could cap holiday-quarter upside.",
+      "invalidation": "Concrete data showing iPhone Duo supply constraints easing with strong holiday sell-through would argue for UP. A material adverse development in App Store regulation, cybersecurity, or the OpenAI litigation would argue for DOWN. A move beyond ~5% in either direction on new company-specific news would also invalidate the call.",
+      "rank": 2
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "model_direction": "DOWN",
+      "neutral_reason": "confidence 35 below 45",
+      "horizon": "1m",
+      "confidence": 35,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 80,
+        "source_quality": 62,
+        "recency": 53,
+        "agreement": 75,
+        "priced_in": 100,
+        "base": 71,
+        "independent_sources": 3
+      },
+      "price": 138.81,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -7.81,
+        "5d": -7.76,
+        "1m": -30.64
+      },
+      "thesis": "Nvidia filed its first late-filing notice since 2006. It disclosed material weaknesses in financial controls and said three earlier statements should no longer be relied upon. This comes amid a board probe of the CEO over possible export-control violations, which points to a prolonged overhang of restatement and governance uncertainty. The stock already fell 7.8% on Dec. 4 and about 31% over the past month, so much of the shock may be priced in. However, an unresolved restatement and a CEO investigation tend to keep pressure on for weeks rather than days.",
+      "evidence": [
+        {
+          "item_id": "N008",
+          "why": "Late-filing notice, material weaknesses in controls, three prior statements no longer reliable, and a board investigation of the CEO including possible export-control violations.",
+          "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026",
+          "source": "Stock Titan",
+          "published_date": "2026-12-04",
+          "headline": "Nvidia delays its 10-Q and discloses material weaknesses in financial controls",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N007",
+          "why": "High-quality source reports Huang's testimony on chip diversion raised leadership questions amid the board probe and delayed 10-Q.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming",
+          "source": "Bloomberg",
+          "published_date": "2026-12-04",
+          "headline": "Nvidia investors largely shrug off Huang's Senate testimony as earnings boom",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "high",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N014",
+          "why": "Stock fell 3.2% after lawmakers criticized Huang following a closed-door interview on suspected chip diversion to China via Megaspeed.",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-3-2026/",
+          "source": "Gotrade News",
+          "published_date": "2026-12-03",
+          "headline": "Nvidia falls 3.2% after lawmakers criticize Jensen Huang over chip diversion to China",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N006",
+          "why": "Stock underperformed QQQ on Dec. 3 during the congressional hearing on China chip exports.",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-4-2026/",
+          "source": "Gotrade News",
+          "published_date": "2026-12-04",
+          "headline": "Nvidia slips to $150.57 as Huang faces congressional hearing on China chip exports",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N018",
+          "why": "Counterpoint: reports that a US government equity stake should be taken seriously lifted the stock 2.7%, showing possible policy support.",
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-2-2026/",
+          "source": "Gotrade News",
+          "published_date": "2026-12-02",
+          "headline": "Nvidia rises 2.7% on reports the US government may take an equity stake",
+          "catalyst_type": "regulatory",
+          "sentiment": "positive",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "After a roughly 31% one-month decline, a lot of bad news may already be discounted. A timely 10-Q filing, a restatement with limited financial impact, or a clean outcome from the board probe could spark a sharp relief rally. Talk of a US government equity stake could also put a floor under the shares.",
+      "invalidation": "Nvidia files the delayed 10-Q with only immaterial restatement adjustments. The board investigation clears the CEO without export-control findings. A concrete US government equity-stake announcement is made. The stock recovers above the ~$150 level held before the late-filing notice.",
+      "rank": 3
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Autos / EV",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 1,
+      "model_direction": "NEUTRAL",
+      "rationale": "Tesla's moves are driven by SpaceX merger speculation rather than auto fundamentals. The outcome is binary and unresolved."
+    },
+    {
+      "sector": "Consumer Technology",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 1,
+      "model_direction": "NEUTRAL",
+      "rationale": "Apple's news is incremental: product demand data are mixed with supply shortages, and analyst views and guidance are already known. No sector-wide catalyst is present."
+    },
+    {
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 1,
+      "model_direction": "DOWN",
+      "rationale": "Nvidia's control weaknesses, restatement risk and export-control probe are largely company-specific. As the sector's bellwether, ongoing China-diversion scrutiny and tighter export-tracking requirements are a sentiment headwind for AI chip names, though peers are not directly cited."
+    }
+  ],
+  "track_record": {
+    "overall": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "by_confidence_band": [
+      {
+        "band": "0-39",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      {
+        "band": "40-59",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      {
+        "band": "60-79",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      {
+        "band": "80-100",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    ],
+    "by_direction": {
+      "UP": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "DOWN": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "NEUTRAL": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    },
+    "by_horizon": {
+      "1d": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "1w": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "1m": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    },
+    "by_signal": {
+      "direct": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "read_through": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "earnings_drift": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "earnings_in_window": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    },
+    "open": 33,
+    "total": 33
+  },
+  "graded_this_run": [],
+  "stats": {
+    "items_pulled": 23,
+    "items_used": 22,
+    "predictions_logged": 3
+  },
+  "run_meta": {
+    "pull_log": {
+      "queries": 1,
+      "source": "claude_web_search",
+      "raw_items": 23,
+      "unique_items": 23
+    },
+    "organize_log": {
+      "sent_to_claude": 23,
+      "not_sent_over_cap": 0,
+      "missing_from_claude": 0,
+      "kept": 22,
+      "dropped": {
+        "opinion with no new facts": 1
+      }
+    },
+    "readthrough_log": {
+      "skipped": "ticker-list topic"
+    },
+    "guardrail_removals": 0,
+    "usage": {
+      "calls": {
+        "perplexity": 0,
+        "claude": 3
+      },
+      "input_tokens": 90240,
+      "output_tokens": 18872,
+      "est_cost_usd": 0.8384,
+      "cap_usd": 3.0,
+      "entries": [
+        {
+          "service": "claude",
+          "step": "pull:all_categories (web search x10)",
+          "input_tokens": 76763,
+          "output_tokens": 8388,
+          "est_cost_usd": 0.57481,
+          "model": "claude-opus-5-5",
+          "web_searches": 10
+        },
+        {
+          "service": "claude",
+          "step": "organize",
+          "input_tokens": 6982,
+          "output_tokens": 6535,
+          "est_cost_usd": 0.15863,
+          "model": "claude-opus-5-5",
+          "stop_reason": "end_turn"
+        },
+        {
+          "service": "claude",
+          "step": "rank_and_write",
+          "input_tokens": 6495,
+          "output_tokens": 3949,
+          "est_cost_usd": 0.10496,
+          "model": "claude-opus-5-5",
+          "stop_reason": "end_turn"
+        }
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-06T06:47:15+00:00"
+  }
+}

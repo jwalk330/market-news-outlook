@@ -7,3 +7,6 @@ date,topic,dry_run,service,step,input_tokens,output_tokens,est_cost_usd
 2026-12-06,oil-and-energy,False,claude,organize,4868,4734,0.11415
 2026-12-06,oil-and-energy,False,claude,readthrough,1986,1379,0.03552
 2026-12-06,oil-and-energy,False,claude,rank_and_write,11460,8941,0.22466
+2026-12-06,aapl-nvda-tsla,False,claude,pull:all_categories (web search x10),76763,8388,0.57481
+2026-12-06,aapl-nvda-tsla,False,claude,organize,6982,6535,0.15863
+2026-12-06,aapl-nvda-tsla,False,claude,rank_and_write,6495,3949,0.10496

@@ -1,0 +1,9 @@
+id,date,topic,ticker,direction,horizon,confidence,entry_price,due_date,status,exit_date,exit_price,return_pct,hit
+{{D-45}}-mock-NVDA,{{D-45}},mock,NVDA,UP,1m,72,100.00,{{D-14}},open,,,,
+{{D-45}}-mock-AMD,{{D-45}},mock,AMD,DOWN,1m,58,100.00,{{D-14}},open,,,,
+{{D-30}}-mock-MU,{{D-30}},mock,MU,UP,1w,64,100.00,{{D-23}},open,,,,
+{{D-30}}-mock-INTC,{{D-30}},mock,INTC,DOWN,1w,47,100.00,{{D-23}},open,,,,
+{{D-30}}-mock-AVGO,{{D-30}},mock,AVGO,NEUTRAL,1w,35,100.00,{{D-23}},open,,,,
+{{D-10}}-mock-TSM,{{D-10}},mock,TSM,UP,1d,81,100.00,{{D-9}},open,,,,
+{{D-3}}-mock-ASML,{{D-3}},mock,ASML,UP,1m,66,100.00,{{D-0}},open,,,,
+{{D-60}}-mock-AAPL,{{D-60}},mock,AAPL,UP,1w,52,100.00,{{D-53}},graded,{{D-53}},103.10,3.10,1

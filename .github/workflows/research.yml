@@ -1,0 +1,106 @@
+name: Market research
+
+on:
+  schedule:
+    # Mondays 13:30 UTC = 8:30 am Eastern in winter (EST), 9:30 am in summer (EDT).
+    # GitHub may start scheduled runs some minutes late.
+    - cron: "30 13 * * 1"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: 'Topic, e.g. "AI chips", "oil and energy", or "AAPL, NVDA, TSLA". Blank = next topic in config/topics.yaml'
+        required: false
+        default: ""
+        type: string
+      dry_run:
+        description: "Dry run with mock data (no API credits, nothing committed)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write   # commit reports back to the repo
+  pages: write      # deploy the PWA
+  id-token: write   # required by deploy-pages
+
+concurrency:
+  group: market-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Tests (mock data, free)
+        run: python -m pytest -q
+
+      - name: Run pipeline
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+          # The topic is passed as an environment variable, never pasted into the shell script.
+          TOPIC: ${{ inputs.topic }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python -m pipeline.run --dry-run --topic "${TOPIC:-AI chips}"
+          else
+            python -m pipeline.run --topic "$TOPIC"
+          fi
+
+      - name: Upload dry-run output
+        if: ${{ inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: dryrun-output
+          path: dryrun_output/
+
+      - name: Commit reports
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports predictions.csv docs/data logs
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+            exit 0
+          fi
+          git commit -m "Research report $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          echo "Push failed after 3 attempts" && exit 1
+
+      - name: Configure Pages
+        if: ${{ !inputs.dry_run }}
+        uses: actions/configure-pages@v5
+
+      - name: Upload site
+        if: ${{ !inputs.dry_run }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    if: ${{ !inputs.dry_run }}
+    needs: research
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

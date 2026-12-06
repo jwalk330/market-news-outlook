@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Market News Outlook</title>
+  <meta name="description" content="Weekly news-driven stock outlooks. Informational only, not financial advice.">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Outlook">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a href="#/" class="brand" aria-label="All reports">
+      <img src="icons/icon-192.png" alt="" width="28" height="28">
+      <span>Outlook</span>
+    </a>
+    <a id="run-link" class="run-btn" href="#" target="_blank" rel="noopener noreferrer">Run new topic</a>
+  </header>
+  <div class="disclaimer" role="note">
+    <strong>Informational only. Not financial advice.</strong>
+    Predictions are probabilistic and often wrong. Do not trade money you can't afford to lose.
+  </div>
+  <main id="app" aria-live="polite">
+    <p class="muted">Loading…</p>
+  </main>
+  <footer class="foot muted">
+    News: Perplexity Sonar · Analysis: Claude · Prices: Yahoo Finance (unofficial, delayed)
+  </footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

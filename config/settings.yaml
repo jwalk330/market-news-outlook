@@ -1,0 +1,72 @@
+# Pipeline settings. Change these without touching code.
+
+models:
+  claude: claude-opus-5-5          # used for organize + rank + write-up
+  claude_effort: high              # low | medium | high | xhigh | max
+  claude_max_tokens: 32000         # per call (streamed)
+  claude_use_fallbacks: true       # server-side refusal fallback ("default" routing)
+  perplexity: sonar-pro            # sonar | sonar-pro
+
+# ---- Spending cap (hard limits per run) ----
+budget:
+  max_perplexity_calls: 6          # one per news category below
+  max_claude_calls: 2              # organize + rank/write-up
+  max_estimated_cost_usd: 3.00     # abort before the next call if the run has spent more than this
+  # Price table for the cost estimate (USD). Check current pricing pages if these change.
+  claude_input_per_mtok: 4.00
+  claude_output_per_mtok: 20.00
+  perplexity_per_request: 0.02     # rough request fee + tokens for sonar-pro at low context
+  perplexity_input_per_mtok: 3.00
+  perplexity_output_per_mtok: 15.00
+
+# ---- Pull ----
+news:
+  lookback_days: 7
+  max_items_to_claude: 80          # items sent to the organize step (cost control)
+  summary_chars: 600               # each item summary is cut to this length before Claude sees it
+  categories:
+    - name: earnings
+      ask: "earnings results, revenue/EPS beats or misses, and forward guidance changes"
+    - name: analyst
+      ask: "analyst rating changes, upgrades, downgrades, and price target changes"
+    - name: macro
+      ask: "macroeconomic and Federal Reserve news (rates, inflation, jobs data, tariffs) that directly affects these companies"
+    - name: regulatory
+      ask: "regulation, export controls, antitrust, lawsuits, and government policy"
+    - name: supply_chain_product
+      ask: "supply chain, production, capacity, product launches, contracts, and major customer wins or losses"
+    - name: insider_institutional
+      ask: "insider buying or selling, institutional ownership changes, activist stakes, buybacks, and secondary offerings"
+
+prices:
+  max_tickers: 15                  # rank at most this many tickers per run
+
+# ---- Ranking ----
+ranking:
+  weights:                          # combined into a 0-100 base score
+    news_strength: 0.35
+    source_quality: 0.20
+    recency: 0.15
+    agreement: 0.30
+  priced_in_penalty: 0.5            # confidence *= (1 - penalty * priced_in/100)
+  priced_in_move_pct:               # a move this big in the predicted direction = fully priced in
+    "1d": 4.0
+    "1w": 8.0
+    "1m": 15.0
+  min_sources_for_call: 2           # fewer distinct sources -> NEUTRAL
+  min_confidence_for_call: 45       # below this -> NEUTRAL
+  max_confidence: 85                # never claim more than this
+  neutral_max_confidence: 50
+
+# ---- Grading ----
+grading:
+  horizon_trading_days:
+    "1d": 1
+    "1w": 5
+    "1m": 21
+  # A NEUTRAL call counts as a hit if the absolute move stays inside this band (%).
+  neutral_band_pct:
+    "1d": 1.0
+    "1w": 2.5
+    "1m": 5.0
+  confidence_bands: [[0, 39], [40, 59], [60, 79], [80, 100]]

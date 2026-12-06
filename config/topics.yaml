@@ -1,0 +1,13 @@
+# Topics used by the scheduled (cron) run.
+# A manual run from the GitHub app ("Run workflow") can pass any topic instead.
+#
+# schedule_mode:
+#   rotate -> one topic per week, cycling through the list (cheapest)
+#   all    -> every topic, every scheduled run (cost x number of topics)
+schedule_mode: rotate
+
+topics:
+  - "AI chips"
+  - "oil and energy"
+  - "AAPL, NVDA, TSLA"
+  - "big banks and interest rates"

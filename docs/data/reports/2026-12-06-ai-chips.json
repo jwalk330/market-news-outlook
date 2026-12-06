@@ -1,0 +1,1337 @@
+{
+  "disclaimer": "Informational only. Not financial advice. Predictions are probabilistic and often wrong. Do not trade money you can't afford to lose.",
+  "topic": "AI chips",
+  "topic_slug": "ai-chips",
+  "date": "2026-12-06",
+  "dry_run": false,
+  "lookback_days": 7,
+  "market_context": "AI chip stocks sold off sharply on Dec 4, 2026, with the PHLX Semiconductor Index down 6.4%. Several shocks converged: weak jobs data with 10-year yields near 5.08%, a WSJ report that OpenAI's revenue stalled about 20% below target, TrendForce's cut to its 2027 AI server growth forecast, and new US export license rules for Southeast Asia and Brazil. Nvidia faces additional company-specific pressure from a delayed 10-Q over material weaknesses and Senate scrutiny, and is down about 31% in a month. Many names had rallied earlier in the week, so five-day moves are mixed, and near-term direction hinges on the Nvidia filing, Broadcom, Oracle and Micron earnings, and export-control clarity.",
+  "summary": {
+    "top_up": [],
+    "top_down": [],
+    "key_risks": [
+      "Nvidia governance: the 10-Q could be delayed further or include a restatement, or it could be filed cleanly and trigger a relief rally.",
+      "Export-control escalation or clarification from BIS, and possible new legislation such as the GAIN AI Act.",
+      "Macro: unexpected job losses and 10-year yields near 5.08% could drive further multiple compression or, if reversed, a sharp rebound.",
+      "OpenAI funding and demand concerns spreading to hyperscaler capex plans.",
+      "Many items come from low-quality sources, so key facts such as the ODM delivery freezes and the criminal referral need confirmation."
+    ],
+    "watch_next": [
+      "Nvidia's extended 10-Q deadline around Dec 9, 2026 and details on the material weaknesses.",
+      "Broadcom earnings on Dec 9, 2026.",
+      "Oracle earnings on Dec 14, 2026, especially commentary on its OpenAI backlog.",
+      "Micron earnings on Dec 17, 2026.",
+      "Further BIS guidance on licenses for Southeast Asia and Brazil, and whether Taiwan ODMs resume Nvidia server deliveries."
+    ],
+    "upcoming_earnings": [
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17"
+      }
+    ],
+    "drift_candidates": [],
+    "read_through": []
+  },
+  "predictions": [
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "sector": "AI Cloud/Infrastructure",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 49,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 40,
+        "source_quality": 55,
+        "recency": 61,
+        "agreement": 50,
+        "priced_in": 0,
+        "base": 49,
+        "independent_sources": 1
+      },
+      "price": 47.94,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -12.23,
+        "5d": 8.58,
+        "1m": -0.99
+      },
+      "thesis": "The WSJ-sourced report of OpenAI revenue running about 20% below target is a negative read for AI compute demand. CoreWeave dropped 12.2% on Dec 4, which already reflects it. With only one item and the stock still up 8.6% over five days, conviction is limited.",
+      "evidence": [
+        {
+          "item_id": "N008",
+          "why": "CoreWeave was among AI names hit premarket after the WSJ OpenAI revenue report.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+          "source": "Investing.com via Yahoo Finance",
+          "published_date": "2026-12-04",
+          "headline": "Global AI chip stocks fall after report that OpenAI revenue missed internal target",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "If the market treats the OpenAI shortfall as a counterparty risk for contracted compute, the decline could deepen.",
+      "invalidation": "Further reporting on OpenAI compute contract cuts would favor DOWN; reassurance on contracted backlog would favor UP.",
+      "rank": 1
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 48,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 40,
+        "source_quality": 45,
+        "recency": 59,
+        "agreement": 55,
+        "priced_in": 0,
+        "base": 48,
+        "independent_sources": 5
+      },
+      "price": 451.14,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -8.01,
+        "5d": 6.27,
+        "1m": -7.7
+      },
+      "thesis": "AMD-specific news is thin. The negatives are sector-wide: OpenAI's revenue shortfall, the TrendForce AI server cut, and a macro sell-off with yields near 5.08%. A small positive is a reported Waymo embedded-processor deal. The 8% one-day drop largely reflects the sector move, and the stock is still up 6% over five days.",
+      "evidence": [
+        {
+          "item_id": "N008",
+          "why": "AMD was among AI names down 4-7% premarket after the WSJ report on OpenAI's revenue stalling.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+          "source": "Investing.com via Yahoo Finance",
+          "published_date": "2026-12-04",
+          "headline": "Global AI chip stocks fall after report that OpenAI revenue missed internal target",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N011",
+          "why": "Lower AI server growth forecast weighs on accelerator demand expectations.",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html",
+          "source": "GlobeNewswire (TrendForce)",
+          "published_date": "2026-12-04",
+          "headline": "TrendForce cuts 2027 AI server shipment growth forecast to about 30% from 36%, citing export controls",
+          "catalyst_type": "supply_chain",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N004",
+          "why": "AMD fell 8.01% to $451.14 in a macro-driven chip sell-off.",
+          "url": "https://www.archyde.com/us-stocks-close-sharply-lower-on-chip-sell-off-ai-doubts/",
+          "source": "Archyde",
+          "published_date": "2026-12-05",
+          "headline": "US stocks close sharply lower on surprise job losses and chip sell-off; Arm down 10%",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N013",
+          "why": "Intraday low near $445; reported multiyear Waymo deal for x86 embedded processors.",
+          "url": "https://en.cryptonomist.ch/2026/12/04/amd-stock-analysis-trades-44533-down/",
+          "source": "The Cryptonomist",
+          "published_date": "2026-12-04",
+          "headline": "AMD trades down 9.2% intraday; Waymo reportedly signs multiyear deal for AMD embedded processors",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N019",
+          "why": "Earlier 8.4% rally on Dec 1 with no company-specific catalyst shows high sector beta.",
+          "url": "https://wisevoter.com/world/us/2026/12/02/amd-stock-jumps-semiconductor-rally-december-2026",
+          "source": "Wisevoter",
+          "published_date": "2026-12-02",
+          "headline": "AMD jumps 8.4% to $463.70 in broad semiconductor rally",
+          "catalyst_type": "other",
+          "sentiment": "positive",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "OpenAI-related demand doubts and slower AI server growth could hit AMD's accelerator ramp harder than the sector, pushing the stock lower over weeks.",
+      "invalidation": "Further downgrades or customer commentary cutting AMD AI GPU expectations would argue for DOWN; a sector rebound on easing yields would argue for UP.",
+      "rank": 2
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 46,
+      "signals": [
+        "direct",
+        "earnings_in_window"
+      ],
+      "signal_notes": [
+        "Earnings scheduled 2026-12-09, inside this horizon: the result can swamp this week's news."
+      ],
+      "next_earnings": "2026-12-09",
+      "scores": {
+        "news_strength": 40,
+        "source_quality": 55,
+        "recency": 66,
+        "agreement": 55,
+        "priced_in": 0,
+        "base": 51,
+        "independent_sources": 3
+      },
+      "price": 317.18,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -7.82,
+        "5d": 1.55,
+        "1m": -2.55
+      },
+      "thesis": "Broadcom fell about 7.8% in the Dec 4 chip sell-off, tied to the OpenAI revenue report and the AI server forecast cut, with no company-specific news. Its Dec 9 earnings report is the dominant near-term catalyst and could swing the stock either way.",
+      "evidence": [
+        {
+          "item_id": "N003",
+          "why": "SOX fell 6.40% on Dec 4 ahead of Broadcom's Dec 9 report.",
+          "url": "https://247wallst.com/investing/2026/12/05/chip-stocks-plunge-as-the-sox-falls-6-4-a-day-after-topping-10000/",
+          "source": "24/7 Wall St.",
+          "published_date": "2026-12-05",
+          "headline": "SOX falls 6.4% to 9,362.48 one day after closing above 10,000",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N008",
+          "why": "Broadcom was among AI names hit premarket after the OpenAI revenue report.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+          "source": "Investing.com via Yahoo Finance",
+          "published_date": "2026-12-04",
+          "headline": "Global AI chip stocks fall after report that OpenAI revenue missed internal target",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N011",
+          "why": "Lower 2027 AI server growth forecast is a sector headwind.",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html",
+          "source": "GlobeNewswire (TrendForce)",
+          "published_date": "2026-12-04",
+          "headline": "TrendForce cuts 2027 AI server shipment growth forecast to about 30% from 36%, citing export controls",
+          "catalyst_type": "supply_chain",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Investors may treat Dec 9 as a referendum on AI custom-silicon demand after the OpenAI news, and any cautious guide could drive a further leg down.",
+      "invalidation": "Dec 9 earnings and guidance clearly above or below expectations would set direction.",
+      "rank": 3
+    },
+    {
+      "ticker": "ARM",
+      "company": "Arm Holdings",
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 45,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 25,
+        "source_quality": 40,
+        "recency": 69,
+        "agreement": 60,
+        "priced_in": 0,
+        "base": 45,
+        "independent_sources": 2
+      },
+      "price": 161.39,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -10.15,
+        "5d": -5.92,
+        "1m": -15.86
+      },
+      "thesis": "Arm's only news is participation in the sector-wide sell-off: a 10.15% one-day drop and about 16% over a month, with no company-specific catalyst. The move looks like high-beta de-rating rather than new fundamental information.",
+      "evidence": [
+        {
+          "item_id": "N004",
+          "why": "Arm fell 10.15% in a macro-driven chip sell-off.",
+          "url": "https://www.archyde.com/us-stocks-close-sharply-lower-on-chip-sell-off-ai-doubts/",
+          "source": "Archyde",
+          "published_date": "2026-12-05",
+          "headline": "US stocks close sharply lower on surprise job losses and chip sell-off; Arm down 10%",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N008",
+          "why": "Arm was among AI names down premarket after the OpenAI revenue report.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+          "source": "Investing.com via Yahoo Finance",
+          "published_date": "2026-12-04",
+          "headline": "Global AI chip stocks fall after report that OpenAI revenue missed internal target",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Arm's rich valuation leaves it exposed if AI sentiment and rates keep deteriorating.",
+      "invalidation": "Continued sector weakness with yields above 5% would favor DOWN; a sector rebound would favor UP.",
+      "rank": 4
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle",
+      "sector": "AI Cloud/Infrastructure",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 45,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": "2026-12-14",
+      "scores": {
+        "news_strength": 35,
+        "source_quality": 50,
+        "recency": 61,
+        "agreement": 45,
+        "priced_in": 0,
+        "base": 45,
+        "independent_sources": 1
+      },
+      "price": 97.52,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -9.44,
+        "5d": -8.97,
+        "1m": -21.18
+      },
+      "thesis": "Oracle's evidence is a derived partner read-through: the OpenAI revenue shortfall raises questions about funding of Oracle's large OpenAI capacity commitment. The stock is already down 21% over a month, and the Dec 14 earnings report is the decisive near-term event.",
+      "evidence": [
+        {
+          "item_id": "N008>ORCL",
+          "why": "OpenAI revenue reportedly stalled about 20% below target, raising questions about funding its contracted compute.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+          "source": "Investing.com via Yahoo Finance",
+          "published_date": "2026-12-04",
+          "headline": "Global AI chip stocks fall after report that OpenAI revenue missed internal target",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "partner",
+          "related_to": "CRWV"
+        }
+      ],
+      "bear_case": "If earnings on Dec 14 show backlog risk or heavy capex strain, the stock could fall further.",
+      "invalidation": "Dec 14 earnings commentary on OpenAI backlog and capex funding will set direction.",
+      "rank": 5
+    },
+    {
+      "ticker": "VRT",
+      "company": "Vertiv",
+      "sector": "AI Data Center Infrastructure",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1m",
+      "confidence": 41,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 25,
+        "source_quality": 40,
+        "recency": 80,
+        "agreement": 40,
+        "priced_in": 0,
+        "base": 41,
+        "independent_sources": 2
+      },
+      "price": 191.54,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -6.81,
+        "5d": 7.18,
+        "1m": -6.82
+      },
+      "thesis": "Vertiv's evidence is a derived same-end-market read-through: slower AI server growth and tighter Southeast Asian data center financing could defer power and cooling orders. Nothing in the items is Vertiv-specific, and the stock is up 7% over five days.",
+      "evidence": [
+        {
+          "item_id": "N011>VRT",
+          "why": "Lower AI server growth forecast.",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html",
+          "source": "GlobeNewswire (TrendForce)",
+          "published_date": "2026-12-04",
+          "headline": "TrendForce cuts 2027 AI server shipment growth forecast to about 30% from 36%, citing export controls",
+          "catalyst_type": "supply_chain",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "NVDA"
+        },
+        {
+          "item_id": "N001>VRT",
+          "why": "Banks are tightening scrutiny of Southeast Asian AI data center loans.",
+          "url": "https://www.world-today-news.com/us-chip-curbs-trigger-bank-scrutiny-loan-delays-for-asian-ai-data-centers/",
+          "source": "World Today News",
+          "published_date": "2026-12-06",
+          "headline": "Banks tighten scrutiny of Southeast Asian AI data center loans after US chip curbs",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "NVDA"
+        }
+      ],
+      "bear_case": "Order deferrals from data center financing stress could surface sooner than expected.",
+      "invalidation": "Reports of data center project cancellations or delays would favor DOWN.",
+      "rank": 6
+    },
+    {
+      "ticker": "INTC",
+      "company": "Intel",
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 39,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 20,
+        "source_quality": 45,
+        "recency": 54,
+        "agreement": 50,
+        "priced_in": 0,
+        "base": 39,
+        "independent_sources": 2
+      },
+      "price": 58.51,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -7.22,
+        "5d": 1.93,
+        "1m": 0.41
+      },
+      "thesis": "Intel appears only incidentally in sector-wide items. Its 7.2% one-day drop leaves it roughly flat over a month, and there is no company-specific catalyst.",
+      "evidence": [
+        {
+          "item_id": "N008",
+          "why": "Intel was listed among AI names down premarket after the OpenAI revenue report.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+          "source": "Investing.com via Yahoo Finance",
+          "published_date": "2026-12-04",
+          "headline": "Global AI chip stocks fall after report that OpenAI revenue missed internal target",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N016",
+          "why": "Sector pressure from lawmakers questioning Nvidia's export compliance; not Intel-specific.",
+          "url": "https://www.heygotrade.com/en/news/amd-amd-stock-news-december-3-2026/",
+          "source": "Gotrade News",
+          "published_date": "2026-12-03",
+          "headline": "AMD falls 1.3% as lawmakers question Nvidia's export compliance",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Broad semiconductor de-risking could keep pressuring Intel despite limited AI accelerator exposure.",
+      "invalidation": "Company-specific news (foundry customer wins or losses) would override this neutral call.",
+      "rank": 7
+    },
+    {
+      "ticker": "ALAB",
+      "company": "Astera Labs",
+      "sector": "AI Networking/Interconnect",
+      "direction": "NEUTRAL",
+      "model_direction": "DOWN",
+      "neutral_reason": "only 1 independent source(s)",
+      "horizon": "1w",
+      "confidence": 38,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 45,
+        "source_quality": 55,
+        "recency": 37,
+        "agreement": 45,
+        "priced_in": 33,
+        "base": 46,
+        "independent_sources": 1
+      },
+      "price": 201.43,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -7.39,
+        "5d": -2.62,
+        "1m": -9.78
+      },
+      "thesis": "Marvell's CEO said leading customers moved to Ethernet in AI racks and that dedicated UALink switches no longer have a market. This is a direct negative for Astera Labs, which fell 8.3% on the comment. A further 7.4% drop on Dec 4 suggests the stock has already absorbed a good part of it.",
+      "evidence": [
+        {
+          "item_id": "N017",
+          "why": "Marvell CEO comments on UALink switches; Astera Labs fell 8.3%.",
+          "url": "https://www.fool.com/investing/2026/12/02/3-ai-chip-stocks-just-flashed-the-same-warning-here-s-what-investors-should-do/",
+          "source": "The Motley Fool",
+          "published_date": "2026-12-02",
+          "headline": "Astera Labs and Credo fall after Marvell CEO says customers moved away from UALink",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "These are a competitor's comments from a single source. Astera may rebut them, and its other products may matter more than UALink switching. The stock is already down about 10% over a month.",
+      "invalidation": "Astera or hyperscaler customers publicly reaffirm UALink plans, or the stock recovers its post-comment losses.",
+      "rank": 8
+    },
+    {
+      "ticker": "ANET",
+      "company": "Arista Networks",
+      "sector": "AI Networking/Interconnect",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 38,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 30,
+        "source_quality": 50,
+        "recency": 37,
+        "agreement": 40,
+        "priced_in": 0,
+        "base": 38,
+        "independent_sources": 1
+      },
+      "price": 196.05,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -2.54,
+        "5d": 12.2,
+        "1m": 9.84
+      },
+      "thesis": "This is a derived same-end-market read-through: Marvell's comment that customers shifted to Ethernet in AI racks supports Ethernet switching demand. The stock is already up 12% over five days and 10% over a month, so the positive appears largely priced, and the evidence is second-order.",
+      "evidence": [
+        {
+          "item_id": "N017>ANET",
+          "why": "Marvell CEO said customers shifted to Ethernet in AI racks, supportive of Ethernet AI networking.",
+          "url": "https://www.fool.com/investing/2026/12/02/3-ai-chip-stocks-just-flashed-the-same-warning-here-s-what-investors-should-do/",
+          "source": "The Motley Fool",
+          "published_date": "2026-12-02",
+          "headline": "Astera Labs and Credo fall after Marvell CEO says customers moved away from UALink",
+          "catalyst_type": "other",
+          "sentiment": "positive",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "MRVL"
+        }
+      ],
+      "bear_case": "Broad AI capex worries and the recent rally could prompt profit-taking despite the supportive comment.",
+      "invalidation": "Hyperscaler networking capex cuts would favor DOWN; new Ethernet design wins would favor UP.",
+      "rank": 9
+    },
+    {
+      "ticker": "DELL",
+      "company": "Dell Technologies",
+      "sector": "AI Servers/Hardware",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 38,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 25,
+        "source_quality": 45,
+        "recency": 54,
+        "agreement": 40,
+        "priced_in": 0,
+        "base": 38,
+        "independent_sources": 2
+      },
+      "price": 355.17,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -5.59,
+        "5d": 12.06,
+        "1m": -4.62
+      },
+      "thesis": "Dell's evidence is a derived read-through as a Nvidia server OEM: the lower AI server growth forecast and peers' delivery freezes. There is no Dell-specific evidence of disruption, and the stock is up 12% over five days.",
+      "evidence": [
+        {
+          "item_id": "N011>DELL",
+          "why": "Lower AI server shipment growth forecast.",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html",
+          "source": "GlobeNewswire (TrendForce)",
+          "published_date": "2026-12-04",
+          "headline": "TrendForce cuts 2027 AI server shipment growth forecast to about 30% from 36%, citing export controls",
+          "catalyst_type": "supply_chain",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "customer",
+          "related_to": "NVDA"
+        },
+        {
+          "item_id": "N015>DELL",
+          "why": "Peer ODMs reportedly froze Nvidia server deliveries amid export-control confusion.",
+          "url": "https://casrai.org/news/us-chip-export-controls-pressure-taiwan-suppliers-2026",
+          "source": "CASRAI",
+          "published_date": "2026-12-03",
+          "headline": "BIS says remote-access grace period does not cover chip shipments; Taiwan server suppliers freeze AI deliveries",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "customer",
+          "related_to": "NVDA"
+        }
+      ],
+      "bear_case": "If export confusion spreads to US OEM shipments, Dell's AI backlog conversion could slip, and the recent rally leaves room to give back.",
+      "invalidation": "Dell-specific shipment delay reports would favor DOWN; strong AI order commentary would favor UP.",
+      "rank": 10
+    },
+    {
+      "ticker": "MPWR",
+      "company": "Monolithic Power Systems",
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1d",
+      "confidence": 38,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 15,
+        "source_quality": 30,
+        "recency": 78,
+        "agreement": 50,
+        "priced_in": 0,
+        "base": 38,
+        "independent_sources": 1
+      },
+      "price": 1339.74,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -8.12,
+        "5d": 5.91,
+        "1m": 6.24
+      },
+      "thesis": "Monolithic Power's only item is a low-quality report of an 8.12% drop in a macro-driven chip sell-off, with nothing company-specific. The stock remains up about 6% over a month.",
+      "evidence": [
+        {
+          "item_id": "N004",
+          "why": "Monolithic Power fell 8.12% to $1,339.74 alongside the chip index.",
+          "url": "https://www.archyde.com/us-stocks-close-sharply-lower-on-chip-sell-off-ai-doubts/",
+          "source": "Archyde",
+          "published_date": "2026-12-05",
+          "headline": "US stocks close sharply lower on surprise job losses and chip sell-off; Arm down 10%",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "High-multiple AI power names may keep de-rating if yields stay near 5%.",
+      "invalidation": "Company-specific news, or a sustained move in the semiconductor index, would override the neutral call.",
+      "rank": 11
+    },
+    {
+      "ticker": "NVDA",
+      "company": "Nvidia",
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "model_direction": "DOWN",
+      "neutral_reason": "confidence 38 below 45",
+      "horizon": "1w",
+      "confidence": 38,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 80,
+        "source_quality": 62,
+        "recency": 67,
+        "agreement": 75,
+        "priced_in": 97,
+        "base": 73,
+        "independent_sources": 7
+      },
+      "price": 138.81,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -7.81,
+        "5d": -7.76,
+        "1m": -30.64
+      },
+      "thesis": "Several negative catalysts are stacking up. A high-quality Bloomberg report confirms a delayed 10-Q tied to material weaknesses in conflict-of-interest controls, and Senate scrutiny over chip diversion is ongoing, with a reported criminal-referral request. On top of that, Taiwan ODMs reportedly froze Nvidia server deliveries and TrendForce cut its AI server growth forecast. The stock is already down about 31% in a month, so much of this is likely priced in, and the downside lean rests mainly on unresolved governance and filing risk ahead of the roughly December 9 deadline.",
+      "evidence": [
+        {
+          "item_id": "N006",
+          "why": "Bloomberg: Nvidia needed more time to file its 10-Q, citing material weaknesses in senior-management conflict-of-interest safeguards and tone at the top.",
+          "url": "https://bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+          "source": "Bloomberg",
+          "published_date": "2026-12-04",
+          "headline": "Nvidia delays its quarterly 10-Q filing, citing material weaknesses in internal controls",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "high",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N002",
+          "why": "NT 10-Q filed; deadline moved to about Dec 9; three past internal-control sign-offs should no longer be relied upon after a board investigation.",
+          "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/",
+          "source": "24/7 Wall St.",
+          "published_date": "2026-12-05",
+          "headline": "Nvidia files Form NT 10-Q and says three past internal-control sign-offs should no longer be relied upon",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N010",
+          "why": "Senate Banking hearing questioned Huang on chip diversion to China and opposition to the GAIN AI Act; a senator called for tighter controls.",
+          "url": "https://app.govly.com/public/signals/265355",
+          "source": "Govly",
+          "published_date": "2026-12-04",
+          "headline": "Senate Banking Committee questions Nvidia CEO Jensen Huang on AI chip export controls",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N015",
+          "why": "BIS said its grace period does not cover chip shipments; Compal and Asus reportedly froze Nvidia AI server deliveries.",
+          "url": "https://casrai.org/news/us-chip-export-controls-pressure-taiwan-suppliers-2026",
+          "source": "CASRAI",
+          "published_date": "2026-12-03",
+          "headline": "BIS says remote-access grace period does not cover chip shipments; Taiwan server suppliers freeze AI deliveries",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N011",
+          "why": "TrendForce cut 2027 AI server shipment growth to about 30% from 36%.",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html",
+          "source": "GlobeNewswire (TrendForce)",
+          "published_date": "2026-12-04",
+          "headline": "TrendForce cuts 2027 AI server shipment growth forecast to about 30% from 36%, citing export controls",
+          "catalyst_type": "supply_chain",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N014",
+          "why": "Briefing notes a reported Warren criminal-referral request, while the CFO says momentum is intact.",
+          "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-04",
+          "source": "Distill Intelligence",
+          "published_date": "2026-12-04",
+          "headline": "Weekly chip briefing: Micron plans $250 billion US investment; Nvidia CFO says momentum intact despite export curbs",
+          "catalyst_type": "other",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N001",
+          "why": "Low-quality report that banks are tightening scrutiny of Southeast Asian AI data center loans after the new export license rules.",
+          "url": "https://www.world-today-news.com/us-chip-curbs-trigger-bank-scrutiny-loan-delays-for-asian-ai-data-centers/",
+          "source": "World Today News",
+          "published_date": "2026-12-06",
+          "headline": "Banks tighten scrutiny of Southeast Asian AI data center loans after US chip curbs",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "A 30% monthly drawdown may already discount the governance and export issues. A timely 10-Q with no restatement, or confirmation that delivery freezes are temporary, could spark a sharp relief rally. The analyst average target of $240 (wide range) signals sell-side support.",
+      "invalidation": "10-Q filed by about Dec 9 with no restatement and limited remediation scope; BIS or ODMs resume Nvidia server shipments; no follow-through on the criminal referral.",
+      "rank": 12
+    },
+    {
+      "ticker": "CRDO",
+      "company": "Credo Technology",
+      "sector": "AI Networking/Interconnect",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 36,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 25,
+        "source_quality": 55,
+        "recency": 37,
+        "agreement": 35,
+        "priced_in": 0,
+        "base": 36,
+        "independent_sources": 1
+      },
+      "price": 102.25,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -9.95,
+        "5d": -11.53,
+        "1m": -25.09
+      },
+      "thesis": "Credo fell only 3.4% on Marvell's comments. A shift toward Ethernet in AI racks is ambiguous rather than clearly negative for Credo. The 25% monthly drop reflects broad AI de-rating more than this item.",
+      "evidence": [
+        {
+          "item_id": "N017",
+          "why": "Credo fell 3.4% after Marvell's comments on Ethernet and UALink.",
+          "url": "https://www.fool.com/investing/2026/12/02/3-ai-chip-stocks-just-flashed-the-same-warning-here-s-what-investors-should-do/",
+          "source": "The Motley Fool",
+          "published_date": "2026-12-02",
+          "headline": "Astera Labs and Credo fall after Marvell CEO says customers moved away from UALink",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Momentum selling in AI interconnect names, together with sector pressure, could extend the decline.",
+      "invalidation": "New customer or product news, or continued interconnect sell-offs, would set direction.",
+      "rank": 13
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1m",
+      "confidence": 36,
+      "signals": [
+        "direct",
+        "earnings_in_window"
+      ],
+      "signal_notes": [
+        "Earnings scheduled 2026-12-17, inside this horizon: the result can swamp this week's news."
+      ],
+      "next_earnings": "2026-12-17",
+      "scores": {
+        "news_strength": 30,
+        "source_quality": 40,
+        "recency": 61,
+        "agreement": 40,
+        "priced_in": 0,
+        "base": 40,
+        "independent_sources": 2
+      },
+      "price": 727.08,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -4.47,
+        "5d": 12.39,
+        "1m": -8.57
+      },
+      "thesis": "Micron's news is mixed and thin: sector pressure from the OpenAI report against a low-quality mention of a planned $250 billion US investment. The Dec 17 earnings report falls inside the horizon and is the likely decisive catalyst. The stock is still up 12% over five days.",
+      "evidence": [
+        {
+          "item_id": "N008",
+          "why": "Micron was among AI names down premarket after the OpenAI revenue report.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+          "source": "Investing.com via Yahoo Finance",
+          "published_date": "2026-12-04",
+          "headline": "Global AI chip stocks fall after report that OpenAI revenue missed internal target",
+          "catalyst_type": "other",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N014",
+          "why": "Low-quality briefing cites a planned $250 billion US investment.",
+          "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-04",
+          "source": "Distill Intelligence",
+          "published_date": "2026-12-04",
+          "headline": "Weekly chip briefing: Micron plans $250 billion US investment; Nvidia CFO says momentum intact despite export curbs",
+          "catalyst_type": "other",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "If AI capex expectations keep falling, HBM demand worries could weigh on the stock into and after earnings.",
+      "invalidation": "Dec 17 results and guidance on HBM demand will set direction.",
+      "rank": 14
+    },
+    {
+      "ticker": "SMCI",
+      "company": "Super Micro Computer",
+      "sector": "AI Servers/Hardware",
+      "direction": "NEUTRAL",
+      "model_direction": "DOWN",
+      "neutral_reason": "confidence 23 below 45",
+      "horizon": "1m",
+      "confidence": 23,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 40,
+        "source_quality": 40,
+        "recency": 69,
+        "agreement": 45,
+        "priced_in": 100,
+        "base": 46,
+        "independent_sources": 3
+      },
+      "price": 24.53,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -5.4,
+        "5d": 3.24,
+        "1m": -17.13
+      },
+      "thesis": "This is a derived, customer-of-Nvidia read-through. New license requirements for exports to Malaysia and other Southeast Asian countries, Taiwan ODM delivery freezes, and the TrendForce AI server cut all point to delayed shipments for a server maker with significant Malaysian capacity. The stock is down 17% over a month, so part is reflected, and the evidence is second-order.",
+      "evidence": [
+        {
+          "item_id": "N015>SMCI",
+          "why": "Taiwan ODMs reportedly froze Nvidia server deliveries after BIS clarified the grace period excludes shipments.",
+          "url": "https://casrai.org/news/us-chip-export-controls-pressure-taiwan-suppliers-2026",
+          "source": "CASRAI",
+          "published_date": "2026-12-03",
+          "headline": "BIS says remote-access grace period does not cover chip shipments; Taiwan server suppliers freeze AI deliveries",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "customer",
+          "related_to": "NVDA"
+        },
+        {
+          "item_id": "N011>SMCI",
+          "why": "TrendForce lowered its 2027 AI server growth forecast.",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html",
+          "source": "GlobeNewswire (TrendForce)",
+          "published_date": "2026-12-04",
+          "headline": "TrendForce cuts 2027 AI server shipment growth forecast to about 30% from 36%, citing export controls",
+          "catalyst_type": "supply_chain",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "customer",
+          "related_to": "NVDA"
+        },
+        {
+          "item_id": "N001>SMCI",
+          "why": "License requirements now apply to Malaysia and other Southeast Asian countries; banks are tightening scrutiny of regional data center loans.",
+          "url": "https://www.world-today-news.com/us-chip-curbs-trigger-bank-scrutiny-loan-delays-for-asian-ai-data-centers/",
+          "source": "World Today News",
+          "published_date": "2026-12-06",
+          "headline": "Banks tighten scrutiny of Southeast Asian AI data center loans after US chip curbs",
+          "catalyst_type": "regulatory",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "customer",
+          "related_to": "NVDA"
+        }
+      ],
+      "bear_case": "Super Micro may obtain licenses or shift production to the US. Read-through evidence is indirect, and the low share price may already discount the risk.",
+      "invalidation": "Super Micro confirms unaffected shipments or licenses granted; ODM delivery freezes lift.",
+      "rank": 15
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "AI Cloud/Infrastructure",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 2,
+      "model_direction": "NEUTRAL",
+      "rationale": "The OpenAI revenue shortfall raises counterparty questions, but prices have already fallen sharply and Oracle earnings are pending."
+    },
+    {
+      "sector": "Semiconductors",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 7,
+      "model_direction": "DOWN",
+      "rationale": "SOX fell 6.4% on Dec 4 on several pressures: OpenAI revenue concerns, the TrendForce AI server cut, export controls, Nvidia governance problems, and 10-year yields near 5.08%. Much of this is reflected in prices, but catalysts remain unresolved."
+    },
+    {
+      "sector": "AI Data Center Infrastructure",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 1,
+      "model_direction": "NEUTRAL",
+      "rationale": "Financing scrutiny and slower AI server growth are risks, but no direct company-level evidence has emerged."
+    },
+    {
+      "sector": "AI Networking/Interconnect",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 3,
+      "model_direction": "NEUTRAL",
+      "rationale": "The shift toward Ethernet is mixed across the group: negative for UALink-exposed names like Astera, supportive for Ethernet vendors."
+    },
+    {
+      "sector": "AI Servers/Hardware",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 2,
+      "model_direction": "DOWN",
+      "rationale": "Export license rules for Southeast Asia, reported ODM delivery freezes and slower AI server growth weigh on server builders. The evidence is mostly derived read-through."
+    }
+  ],
+  "track_record": {
+    "overall": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "by_confidence_band": [
+      {
+        "band": "0-39",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      {
+        "band": "40-59",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      {
+        "band": "60-79",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      {
+        "band": "80-100",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    ],
+    "by_direction": {
+      "UP": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "DOWN": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "NEUTRAL": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    },
+    "by_horizon": {
+      "1d": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "1w": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "1m": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    },
+    "by_signal": {
+      "direct": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "read_through": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "earnings_drift": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "earnings_in_window": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    },
+    "open": 15,
+    "total": 15
+  },
+  "graded_this_run": [],
+  "stats": {
+    "items_pulled": 19,
+    "items_used": 16,
+    "predictions_logged": 15
+  },
+  "run_meta": {
+    "pull_log": {
+      "queries": 1,
+      "source": "claude_web_search",
+      "raw_items": 19,
+      "unique_items": 19
+    },
+    "organize_log": {
+      "sent_to_claude": 19,
+      "not_sent_over_cap": 0,
+      "missing_from_claude": 0,
+      "kept": 16,
+      "dropped": {
+        "Duplicate of N004 (Dec 4 market close) a": 1,
+        "Duplicate of N006 (Nvidia 10-Q delay and": 1,
+        "Opinion with no new facts (strategist ma": 1
+      }
+    },
+    "readthrough_log": {
+      "proposed": 5,
+      "kept": 5,
+      "rejected": 0,
+      "tickers": [
+        "ANET",
+        "DELL",
+        "ORCL",
+        "SMCI",
+        "VRT"
+      ]
+    },
+    "guardrail_removals": 0,
+    "usage": {
+      "calls": {
+        "perplexity": 0,
+        "claude": 4
+      },
+      "input_tokens": 207524,
+      "output_tokens": 25420,
+      "est_cost_usd": 1.4385,
+      "cap_usd": 3.0,
+      "entries": [
+        {
+          "service": "claude",
+          "step": "pull:all_categories (web search x10)",
+          "input_tokens": 184735,
+          "output_tokens": 8871,
+          "est_cost_usd": 1.01636,
+          "model": "claude-opus-5-5",
+          "web_searches": 10
+        },
+        {
+          "service": "claude",
+          "step": "organize",
+          "input_tokens": 6130,
+          "output_tokens": 6104,
+          "est_cost_usd": 0.1466,
+          "model": "claude-opus-5-5",
+          "stop_reason": "end_turn"
+        },
+        {
+          "service": "claude",
+          "step": "readthrough",
+          "input_tokens": 3221,
+          "output_tokens": 1388,
+          "est_cost_usd": 0.04064,
+          "model": "claude-opus-5-5",
+          "stop_reason": "end_turn"
+        },
+        {
+          "service": "claude",
+          "step": "rank_and_write",
+          "input_tokens": 13438,
+          "output_tokens": 9057,
+          "est_cost_usd": 0.23489,
+          "model": "claude-opus-5-5",
+          "stop_reason": "end_turn"
+        }
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-06T06:30:17+00:00"
+  }
+}

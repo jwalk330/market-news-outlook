@@ -1,1 +1,92 @@
-{"updated": null, "overall": {"n": 0, "hits": 0, "hit_rate": null}, "by_confidence_band": [], "open": 0, "total": 0}
+{
+  "updated": "2026-12-06",
+  "overall": {
+    "n": 0,
+    "hits": 0,
+    "hit_rate": null
+  },
+  "by_confidence_band": [
+    {
+      "band": "0-39",
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    {
+      "band": "40-59",
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    {
+      "band": "60-79",
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    {
+      "band": "80-100",
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    }
+  ],
+  "by_direction": {
+    "UP": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "DOWN": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "NEUTRAL": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    }
+  },
+  "by_horizon": {
+    "1d": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "1w": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "1m": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    }
+  },
+  "by_signal": {
+    "direct": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "read_through": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "earnings_drift": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "earnings_in_window": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    }
+  },
+  "open": 15,
+  "total": 15
+}

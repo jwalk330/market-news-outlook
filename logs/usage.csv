@@ -1,0 +1,5 @@
+date,topic,dry_run,service,step,input_tokens,output_tokens,est_cost_usd
+2026-12-06,ai-chips,False,claude,pull:all_categories (web search x10),184735,8871,1.01636
+2026-12-06,ai-chips,False,claude,organize,6130,6104,0.1466
+2026-12-06,ai-chips,False,claude,readthrough,3221,1388,0.04064
+2026-12-06,ai-chips,False,claude,rank_and_write,13438,9057,0.23489

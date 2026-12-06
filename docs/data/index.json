@@ -1,1 +1,15 @@
-{"reports": [], "disclaimer": "Informational only. Not financial advice. Predictions are probabilistic and often wrong. Do not trade money you can't afford to lose."}
+{
+  "reports": [
+    {
+      "id": "2026-12-06-ai-chips",
+      "date": "2026-12-06",
+      "topic": "AI chips",
+      "dry_run": false,
+      "ups": 0,
+      "downs": 0,
+      "top_up": [],
+      "top_down": []
+    }
+  ],
+  "disclaimer": "Informational only. Not financial advice. Predictions are probabilistic and often wrong. Do not trade money you can't afford to lose."
+}

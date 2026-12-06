@@ -139,7 +139,8 @@ def render_markdown(rep: dict) -> str:
 
     m = rep["run_meta"]
     L += ["## Method and run log", "",
-          "News from the Perplexity Sonar API (last 7 days, URL and date required, URL must match a retrieved source). "
+          f"News from {'Claude web search' if m['pull_log'].get('source') == 'claude_web_search' else 'the Perplexity Sonar API'} "
+          "(last 7 days, URL and date required, URL must match a retrieved source). "
           "Claude tags and ranks; confidence is computed in code from news strength, source quality, recency, "
           "agreement across sources, and a penalty when the recent price move already reflects the news. "
           "Thin, mixed or single-source evidence is reported as NEUTRAL. Extra signals: read-through to suppliers, "

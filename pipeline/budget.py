@@ -36,7 +36,8 @@ class Budget:
             )
         self.calls[service] += 1
 
-    def record(self, service: str, step: str, input_tokens: int, output_tokens: int, extra: dict | None = None) -> None:
+    def record(self, service: str, step: str, input_tokens: int, output_tokens: int, extra: dict | None = None,
+               extra_cost: float = 0.0) -> None:
         c = self.cfg
         if service == "claude":
             cost = input_tokens / 1e6 * c["claude_input_per_mtok"] + output_tokens / 1e6 * c["claude_output_per_mtok"]
@@ -46,6 +47,7 @@ class Budget:
                 + input_tokens / 1e6 * c["perplexity_input_per_mtok"]
                 + output_tokens / 1e6 * c["perplexity_output_per_mtok"]
             )
+        cost += extra_cost  # e.g. web search fees
         entry = {
             "service": service,
             "step": step,

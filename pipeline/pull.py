@@ -205,8 +205,18 @@ def pull_news(topic: str, tickers: list[str] | None, settings: dict, client, run
     """Run every category query (within the call cap) and return verified, deduped items."""
     lookback = settings["news"]["lookback_days"]
     start, end = run_date - dt.timedelta(days=lookback), run_date
-    log: dict = {"queries": 0}
+    log: dict = {"queries": 0, "source": getattr(client, "source_name", "perplexity")}
     all_items: list[dict] = []
+    if getattr(client, "single_query", False):
+        # Claude web search: one request covering every category (it runs several searches itself).
+        combined = {"name": "all", "ask": "; ".join(c["ask"] for c in settings["news"]["categories"])}
+        raw = client.search(build_query(topic, tickers, combined, start, end).replace("up to 10", "up to 25"), "all_categories")
+        log["queries"] = 1
+        all_items.extend(parse_response(raw, start, end, log))
+        log["raw_items"] = len(all_items)
+        items = dedupe(all_items)
+        log["unique_items"] = len(items)
+        return items, log
     cap = settings["budget"]["max_perplexity_calls"]
     for category in settings["news"]["categories"][:cap]:
         query = build_query(topic, tickers, category, start, end)

@@ -10,17 +10,23 @@ models:
 # ---- Spending cap (hard limits per run) ----
 budget:
   max_perplexity_calls: 6          # one per news category below
-  max_claude_calls: 3              # organize + read-through + rank/write-up
+  max_claude_calls: 4              # (news search if no Perplexity key) + organize + read-through + rank/write-up
   max_estimated_cost_usd: 3.00     # abort before the next call if the run has spent more than this
   # Price table for the cost estimate (USD). Check current pricing pages if these change.
   claude_input_per_mtok: 4.00
   claude_output_per_mtok: 20.00
+  claude_web_search_per_1k: 10.00  # Claude web search fee per 1,000 searches
   perplexity_per_request: 0.02     # rough request fee + tokens for sonar-pro at low context
   perplexity_input_per_mtok: 3.00
   perplexity_output_per_mtok: 15.00
 
 # ---- Pull ----
 news:
+  # auto = Perplexity when PERPLEXITY_API_KEY is set, otherwise Claude's web search tool
+  provider: auto                   # auto | perplexity | claude
+  claude_search:
+    max_searches: 10               # web searches Claude may run per pull
+    effort: medium
   lookback_days: 7
   max_items_to_claude: 80          # items sent to the organize step (cost control)
   summary_chars: 600               # each item summary is cut to this length before Claude sees it

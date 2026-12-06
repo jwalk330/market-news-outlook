@@ -24,6 +24,7 @@ from .guardrails import scrub_obj
 from .llm import ClaudeLLM, LLMError, MockLLM
 from .organize import group_by_ticker, organize
 from .prices import MockPrices, YFinancePrices, get_snapshots
+from .news_claude import ClaudeNewsClient
 from .pull import PerplexityClient, RawResponse, pull_news
 from .rank import rank, select_tickers
 from .readthrough import find_readthrough
@@ -95,7 +96,14 @@ def run_topic(topic: str, *, root: Path, dry_run: bool, run_date: dt.date, setti
         print(f"[topic] ticker list: {', '.join(forced)}")
 
     prices = MockPrices() if dry_run else YFinancePrices()
-    news_client = MockPerplexity(budget, run_date) if dry_run else PerplexityClient(settings, budget)
+    if dry_run:
+        news_client = MockPerplexity(budget, run_date)
+    else:
+        provider = settings["news"].get("provider", "auto")
+        if provider == "auto":
+            provider = "perplexity" if os.environ.get("PERPLEXITY_API_KEY") else "claude"
+        news_client = PerplexityClient(settings, budget) if provider == "perplexity" else ClaudeNewsClient(settings, budget)
+        print(f"[pull] news source: {provider}")
     llm = MockLLM(budget) if dry_run else ClaudeLLM(settings, budget)
 
     # 0. grade older predictions first

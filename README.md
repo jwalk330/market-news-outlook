@@ -63,6 +63,8 @@ Repository → **Settings** → **Secrets and variables** → **Actions** → **
 | `ANTHROPIC_API_KEY` | console.anthropic.com → API Keys |
 | `PERPLEXITY_API_KEY` | perplexity.ai → Settings → API |
 
+`PERPLEXITY_API_KEY` is optional. Without it, the pipeline finds news with Claude's built-in web search instead (about $0.01 per search, up to 10 per run). Add the key at any time to switch back to Perplexity, or set `news.provider` in `config/settings.yaml`.
+
 Keys are only read from these secrets as environment variables. They are never written to files, logs or the web app.
 
 ### 3. Enable GitHub Pages

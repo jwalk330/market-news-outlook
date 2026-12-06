@@ -207,3 +207,24 @@ def test_earnings_inside_horizon_discounts():
     event = _drift_case(1.0, next_earnings="2026-12-15")
     assert "earnings_in_window" in event["signals"]
     assert event["confidence"] < clear["confidence"]
+
+
+def test_claude_web_search_response_is_verified():
+    """Claude web search output is converted and checked like Perplexity output."""
+    from types import SimpleNamespace as NS
+
+    from pipeline.news_claude import to_perplexity_shape
+    from pipeline.pull import parse_response, RawResponse
+
+    msg = NS(content=[
+        NS(type="text", text="Searching."),
+        NS(type="web_search_tool_result", content=[NS(url="https://www.reuters.com/a", title="A", page_age="2026-12-02")]),
+        NS(type="text", text='{"items": [{"headline": "Real", "summary": "s", "tickers": ["NVDA"], '),
+        NS(type="text", text='"url": "https://www.reuters.com/a", "source": "Reuters", "published_date": "2026-12-02"}, '
+                             '{"headline": "Invented", "summary": "s", "tickers": ["AMD"], "url": "https://fake.example/x", '
+                             '"source": "X", "published_date": "2026-12-02"}]}'),
+    ])
+    log = {}
+    items = parse_response(RawResponse("all", to_perplexity_shape(msg)), dt.date(2026, 11, 27), dt.date(2026, 12, 4), log)
+    assert [i["headline"] for i in items] == ["Real"]
+    assert log["dropped_unverified_url"] == 1

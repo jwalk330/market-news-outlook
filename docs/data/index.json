@@ -1,6 +1,20 @@
 {
   "reports": [
     {
+      "id": "2026-12-06-oil-and-energy",
+      "date": "2026-12-06",
+      "topic": "oil and energy",
+      "dry_run": false,
+      "ups": 1,
+      "downs": 1,
+      "top_up": [
+        "XOM"
+      ],
+      "top_down": [
+        "XLE"
+      ]
+    },
+    {
       "id": "2026-12-06-ai-chips",
       "date": "2026-12-06",
       "topic": "AI chips",

@@ -1,0 +1,1326 @@
+{
+  "disclaimer": "Informational only. Not financial advice. Predictions are probabilistic and often wrong. Do not trade money you can't afford to lose.",
+  "topic": "oil and energy",
+  "topic_slug": "oil-and-energy",
+  "date": "2026-12-06",
+  "dry_run": false,
+  "lookback_days": 7,
+  "market_context": "Crude had a weak week: Brent was down about 4% to $91.63 after record US output, a 3.3m-barrel crude build, gasoline builds and a soft US jobs print, following November declines of 18-21%. Major forecasters converge on a roughly 3m b/d 2027 surplus, while repeated Hormuz tanker explosions and an OPEC+ subgroup warning about disruptions keep a geopolitical premium. Energy equities diverged from crude: XLE rose about 2% on the week as the majors guided to capex discipline, debt reduction and, for XOM, 10% production growth with $20bn of buybacks. Small-cap and LatAm names were driven by thin, low-quality news or price action alone.",
+  "summary": {
+    "top_up": [
+      {
+        "ticker": "XOM",
+        "company": "Exxon Mobil Corporation",
+        "confidence": 50,
+        "horizon": "1m",
+        "headline": "ExxonMobil plans to raise 2027 oil and gas output 10% to its highest level in at least 50 years"
+      }
+    ],
+    "top_down": [
+      {
+        "ticker": "XLE",
+        "company": "Energy Select Sector SPDR Fund",
+        "confidence": 48,
+        "horizon": "1w",
+        "headline": "Brent dips 1.4% on Dec 4 after an unexpected fall in US jobs"
+      }
+    ],
+    "key_risks": [
+      "Geopolitical escalation around the Strait of Hormuz could quickly reverse crude weakness.",
+      "OPEC+ could announce 2027 production cuts or targets; it has disclosed none yet.",
+      "US macro data (jobs, demand) affecting both crude and broad risk appetite.",
+      "The 2027 surplus consensus may already be priced after November's roughly 18-21% crude drop, limiting further downside.",
+      "Several sources are low quality or derived read-throughs, and the items give somewhat inconsistent Brent levels across the week."
+    ],
+    "watch_next": [
+      "Dec 15: ExxonMobil's reported target date to sign the Majnoon field term sheet with Iraq.",
+      "Weekly EIA crude and gasoline inventory reports and US production data.",
+      "OPEC+ disclosure of 2027 production targets.",
+      "Further Hormuz tanker incidents or shipping disruptions.",
+      "Next US employment data release."
+    ],
+    "upcoming_earnings": [],
+    "drift_candidates": [],
+    "read_through": []
+  },
+  "predictions": [
+    {
+      "ticker": "XOM",
+      "company": "Exxon Mobil Corporation",
+      "sector": "Integrated Oil & Gas",
+      "direction": "UP",
+      "model_direction": "UP",
+      "neutral_reason": null,
+      "horizon": "1m",
+      "confidence": 50,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 45,
+        "source_quality": 62,
+        "recency": 46,
+        "agreement": 50,
+        "priced_in": 0,
+        "base": 50,
+        "independent_sources": 3
+      },
+      "price": 162.3,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": 0.58,
+        "5d": 1.32,
+        "1m": -4.12
+      },
+      "thesis": "Bloomberg reports a plan for about 10% production growth to roughly 5m boe/d in 2027 with $20bn of buybacks, and a possible Dec 15 Majnoon term sheet adds optionality. The stock is down about 4% over a month and only up about 1.3% since the plan, so the reaction looks modest. Lower crude is a meaningful offset.",
+      "evidence": [
+        {
+          "item_id": "N012",
+          "why": "High-quality report of a 10% production increase, $28-30bn capex and $20bn of buybacks for 2027.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/exxon-is-planning-to-push-oil-production-up-10-to-50-year-high",
+          "source": "Bloomberg",
+          "published_date": "2026-12-01",
+          "headline": "ExxonMobil plans to raise 2027 oil and gas output 10% to its highest level in at least 50 years",
+          "catalyst_type": "guidance",
+          "sentiment": "positive",
+          "source_quality": "high",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N004",
+          "why": "Exxon reportedly aims to sign a term sheet on Dec 15 for the 450,000 b/d-capacity Majnoon field.",
+          "url": "https://www.mees.com/2026/12/4/news-in-brief/iraq-exxonchevron-talks-continue/54da62b0-efe2-11f1-840a-abfc5a45fbbf",
+          "source": "MEES",
+          "published_date": "2026-12-04",
+          "headline": "ExxonMobil and Chevron continue talks with Iraq on southern oil field development",
+          "catalyst_type": "other",
+          "sentiment": "neutral",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N008",
+          "why": "Capex growth contained at about 3% after an $11bn net-debt reduction, supporting returns (low-quality secondary source).",
+          "url": "https://www.world-today-news.com/exxon-and-chevron-hold-back-on-capital-spending-despite-iran-war-windfall/",
+          "source": "World Today News",
+          "published_date": "2026-12-03",
+          "headline": "Exxon and Chevron limit 2027 spending growth to about 3% despite gains from higher oil prices",
+          "catalyst_type": "guidance",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "A 3m b/d 2027 surplus consensus and falling crude could overwhelm volume growth. The buyback figure may already be expected, and Iraq deals carry execution and political risk.",
+      "invalidation": "The Majnoon term sheet is delayed or cancelled after Dec 15, Brent falls well below $85, or the buyback is guided lower.",
+      "rank": 1
+    },
+    {
+      "ticker": "XLE",
+      "company": "Energy Select Sector SPDR Fund",
+      "sector": "Energy (diversified ETF)",
+      "direction": "DOWN",
+      "model_direction": "DOWN",
+      "neutral_reason": null,
+      "horizon": "1w",
+      "confidence": 48,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 40,
+        "source_quality": 48,
+        "recency": 50,
+        "agreement": 55,
+        "priced_in": 0,
+        "base": 48,
+        "independent_sources": 4
+      },
+      "price": 62.91,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": 0.13,
+        "5d": 2.01,
+        "1m": -0.96
+      },
+      "thesis": "Most crude headlines are bearish: inventory builds, record US output, a soft US jobs print and a growing consensus for a roughly 3m b/d 2027 surplus. Against that, XLE rose about 2% over five days while Brent fell about 4% on the week, which leaves room for equities to catch down. Hormuz tanker incidents keep a geopolitical bid, so conviction is modest.",
+      "evidence": [
+        {
+          "item_id": "N001",
+          "why": "Brent fell 1.4% to $91.63 on Dec 4 on weak US jobs and rising crude and gasoline stocks, ending the week about 4% lower.",
+          "url": "https://www.nationthailand.com/news/world/40074290",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-05",
+          "headline": "Brent dips 1.4% on Dec 4 after an unexpected fall in US jobs",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N005",
+          "why": "Record US output and a 3.3m-barrel crude build sent Brent down 2.5% and WTI down 3% on Dec 3.",
+          "url": "https://www.nationthailand.com/news/world/40074244",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-04",
+          "headline": "Brent falls 2.5% on Dec 3 as US oil output hits a record",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N006",
+          "why": "Macquarie joins the IEA, Goldman and JPMorgan in forecasting a roughly 3m b/d 2027 surplus (low-quality source).",
+          "url": "https://wisevoter.com/world/2026/12/04/oil-falls-toward-weekly-loss-global-glut",
+          "source": "Wisevoter",
+          "published_date": "2026-12-04",
+          "headline": "Macquarie joins IEA, Goldman and JPMorgan in forecasting a 2027 oil surplus as crude heads for a weekly loss",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N013",
+          "why": "Counterpoint: another Hormuz tanker explosion lifted crude and XLE on Dec 1, after a steep November oil selloff.",
+          "url": "https://zacks.com/stock/news/3037671/stock-market-news-for-dec-1-2026?cid=CS-ZC-FT-market_news-3037671",
+          "source": "Zacks",
+          "published_date": "2026-12-01",
+          "headline": "Stocks rise as crude rebounds after its biggest monthly drop since March 2020; energy ETF gains 0.9%",
+          "catalyst_type": "macro",
+          "sentiment": "positive",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N014",
+          "why": "The OPEC+ subgroup warned of supply disruptions but gave no 2027 targets, so policy remains an open wildcard.",
+          "url": "https://www.manilatimes.net/2026/11/30/world/americas-emea/major-opec-members-end-meeting-without-disclosing-2027-production-targets/2479740",
+          "source": "The Manila Times",
+          "published_date": "2026-11-30",
+          "headline": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+          "catalyst_type": "macro",
+          "sentiment": "neutral",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Surplus forecasts are widely known and likely priced in after November's roughly 18-21% crude drop. Escalation around Hormuz could quickly add risk premium, and integrated majors' buybacks support the ETF. The items also give somewhat inconsistent Brent levels, which lowers confidence in the exact weekly move.",
+      "invalidation": "Brent recovers sustainably above about $95, EIA reports show crude draws, OPEC+ announces 2027 cuts, or a major Hormuz disruption occurs.",
+      "rank": 2
+    },
+    {
+      "ticker": "CVX",
+      "company": "Chevron Corporation",
+      "sector": "Integrated Oil & Gas",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1m",
+      "confidence": 50,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 35,
+        "source_quality": 62,
+        "recency": 51,
+        "agreement": 60,
+        "priced_in": 0,
+        "base": 50,
+        "independent_sources": 4
+      },
+      "price": 212.31,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -0.01,
+        "5d": -0.07,
+        "1m": -2.14
+      },
+      "thesis": "Chevron's 2027 budget is disciplined: organic capex sits below the midpoint of its long-term range, international upstream spending rises and US shale spending is cut about 15%. That is consistent with existing capital-return messaging rather than a new catalyst. The stock is flat over the week, and the Iraq talks are early-stage.",
+      "evidence": [
+        {
+          "item_id": "N010",
+          "why": "Company release: 2027 organic capex of $18.5-19.5bn, below the midpoint of its $18-21bn range, plus $2.4-2.8bn of affiliate capex.",
+          "url": "https://www.chevron.com/newsroom/2026/q4/chevron-announces-2027-capex-budget",
+          "source": "Chevron",
+          "published_date": "2026-12-02",
+          "headline": "Chevron sets 2027 capex budget at $18.5-19.5 billion, below the midpoint of its long-term range",
+          "catalyst_type": "guidance",
+          "sentiment": "neutral",
+          "source_quality": "high",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N003",
+          "why": "Spending shifts to international upstream ($10.1-10.5bn) while Permian, DJ and Bakken spending is cut 15% to about $5bn.",
+          "url": "https://rigzone.com/news/chevron_to_raise_overseas_investment_cut_us_shale_spending-04-dec-2026-185242-article",
+          "source": "Rigzone",
+          "published_date": "2026-12-04",
+          "headline": "Chevron to raise overseas upstream investment and cut US shale spending 15% in 2027",
+          "catalyst_type": "guidance",
+          "sentiment": "neutral",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N008",
+          "why": "Capex growth held to about 3% after a $13bn net-debt cut in 9M 2026, supporting shareholder returns (low-quality secondary source citing FT).",
+          "url": "https://www.world-today-news.com/exxon-and-chevron-hold-back-on-capital-spending-despite-iran-war-windfall/",
+          "source": "World Today News",
+          "published_date": "2026-12-03",
+          "headline": "Exxon and Chevron limit 2027 spending growth to about 3% despite gains from higher oil prices",
+          "catalyst_type": "guidance",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        },
+        {
+          "item_id": "N004",
+          "why": "Chevron met Iraqi officials on southern field terms; there is no concrete Chevron deal yet.",
+          "url": "https://www.mees.com/2026/12/4/news-in-brief/iraq-exxonchevron-talks-continue/54da62b0-efe2-11f1-840a-abfc5a45fbbf",
+          "source": "MEES",
+          "published_date": "2026-12-04",
+          "headline": "ExxonMobil and Chevron continue talks with Iraq on southern oil field development",
+          "catalyst_type": "other",
+          "sentiment": "neutral",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Falling crude and the cut to short-cycle US shale spending could weigh on near-term volumes. Alternatively, investors may reward the capex restraint more than expected and push the stock higher.",
+      "invalidation": "A sharp crude move in either direction, or a concrete Chevron Iraq agreement or change in buyback pace, would argue for a directional call.",
+      "rank": 3
+    },
+    {
+      "ticker": "OXY",
+      "company": "Occidental Petroleum",
+      "sector": "Exploration & Production",
+      "direction": "NEUTRAL",
+      "model_direction": "DOWN",
+      "neutral_reason": "confidence 41 below 45",
+      "horizon": "1w",
+      "confidence": 41,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 28,
+        "source_quality": 45,
+        "recency": 66,
+        "agreement": 40,
+        "priced_in": 0,
+        "base": 41,
+        "independent_sources": 2
+      },
+      "price": 54.56,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -0.8,
+        "5d": 0.72,
+        "1m": -4.83
+      },
+      "thesis": "This is a same-end-market read-through: Occidental is among the most oil-levered large US producers and carries meaningful debt. Lower WTI and surplus forecasts weigh on earnings and deleveraging. The stock is down about 4.8% over a month, partly reflecting this already.",
+      "evidence": [
+        {
+          "item_id": "N001>OXY",
+          "why": "Derived: the weekly crude decline pressures oil-levered earnings.",
+          "url": "https://www.nationthailand.com/news/world/40074290",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-05",
+          "headline": "Brent dips 1.4% on Dec 4 after an unexpected fall in US jobs",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        },
+        {
+          "item_id": "N005>OXY",
+          "why": "Derived: record US output and inventory builds pushed WTI down 3%.",
+          "url": "https://www.nationthailand.com/news/world/40074244",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-04",
+          "headline": "Brent falls 2.5% on Dec 3 as US oil output hits a record",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        },
+        {
+          "item_id": "N006>OXY",
+          "why": "Derived, low-quality source: the consensus 2027 surplus weighs on the deleveraging outlook.",
+          "url": "https://wisevoter.com/world/2026/12/04/oil-falls-toward-weekly-loss-global-glut",
+          "source": "Wisevoter",
+          "published_date": "2026-12-04",
+          "headline": "Macquarie joins IEA, Goldman and JPMorgan in forecasting a 2027 oil surplus as crude heads for a weekly loss",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        }
+      ],
+      "bear_case": "Part of the crude drop is already reflected in the one-month decline, and crude's geopolitical risk premium could return quickly.",
+      "invalidation": "Crude recovers above recent highs, or OXY announces asset sales or debt reduction ahead of plan.",
+      "rank": 4
+    },
+    {
+      "ticker": "DVN",
+      "company": "Devon Energy",
+      "sector": "Exploration & Production",
+      "direction": "NEUTRAL",
+      "model_direction": "DOWN",
+      "neutral_reason": "confidence 40 below 45",
+      "horizon": "1w",
+      "confidence": 40,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 25,
+        "source_quality": 45,
+        "recency": 66,
+        "agreement": 40,
+        "priced_in": 0,
+        "base": 40,
+        "independent_sources": 2
+      },
+      "price": 43.59,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": 0.39,
+        "5d": 1.75,
+        "1m": -1.2
+      },
+      "thesis": "This is a same-end-market read-through: Devon's variable dividend ties shareholder returns to oil prices, so the roughly $5/bbl weekly drop and bearish 2027 supply outlook lower expected payouts. The stock rose about 1.75% over five days, diverging from crude, which leaves catch-down risk.",
+      "evidence": [
+        {
+          "item_id": "N001>DVN",
+          "why": "Derived: the weekly Brent decline reduces expected free cash flow.",
+          "url": "https://www.nationthailand.com/news/world/40074290",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-05",
+          "headline": "Brent dips 1.4% on Dec 4 after an unexpected fall in US jobs",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        },
+        {
+          "item_id": "N005>DVN",
+          "why": "Derived: crude builds and record US output weigh on WTI.",
+          "url": "https://www.nationthailand.com/news/world/40074244",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-04",
+          "headline": "Brent falls 2.5% on Dec 3 as US oil output hits a record",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        },
+        {
+          "item_id": "N006>DVN",
+          "why": "Derived, low-quality source: 2027 surplus forecasts dim the outlook for the variable dividend.",
+          "url": "https://wisevoter.com/world/2026/12/04/oil-falls-toward-weekly-loss-global-glut",
+          "source": "Wisevoter",
+          "published_date": "2026-12-04",
+          "headline": "Macquarie joins IEA, Goldman and JPMorgan in forecasting a 2027 oil surplus as crude heads for a weekly loss",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        }
+      ],
+      "bear_case": "There is no Devon-specific news, and equity investors may already discount a lower price deck. A geopolitical crude spike would undercut the call.",
+      "invalidation": "Crude rebounds, or Devon announces positive 2027 guidance or a higher fixed return.",
+      "rank": 5
+    },
+    {
+      "ticker": "FANG",
+      "company": "Diamondback Energy",
+      "sector": "Exploration & Production",
+      "direction": "NEUTRAL",
+      "model_direction": "DOWN",
+      "neutral_reason": "confidence 40 below 45",
+      "horizon": "1w",
+      "confidence": 40,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 25,
+        "source_quality": 45,
+        "recency": 66,
+        "agreement": 40,
+        "priced_in": 0,
+        "base": 40,
+        "independent_sources": 2
+      },
+      "price": 182.37,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": 0.48,
+        "5d": 0.06,
+        "1m": -0.28
+      },
+      "thesis": "This is a same-end-market read-through: as a Permian oil pure-play, Diamondback's realizations fall with WTI, which dropped on record US output and inventory builds. The derived item calls its exposure unhedged; that is unverified. The stock has been flat over five days and a month, suggesting little crude weakness priced, but the evidence is indirect.",
+      "evidence": [
+        {
+          "item_id": "N001>FANG",
+          "why": "Derived: the weekly Brent decline reduces realized revenue for oil producers.",
+          "url": "https://www.nationthailand.com/news/world/40074290",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-05",
+          "headline": "Brent dips 1.4% on Dec 4 after an unexpected fall in US jobs",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        },
+        {
+          "item_id": "N005>FANG",
+          "why": "Derived: WTI fell 3% on record US output and a 3.3m-barrel crude build.",
+          "url": "https://www.nationthailand.com/news/world/40074244",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-04",
+          "headline": "Brent falls 2.5% on Dec 3 as US oil output hits a record",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        },
+        {
+          "item_id": "N006>FANG",
+          "why": "Derived, low-quality source: 2027 surplus forecasts weigh on the medium-term price deck.",
+          "url": "https://wisevoter.com/world/2026/12/04/oil-falls-toward-weekly-loss-global-glut",
+          "source": "Wisevoter",
+          "published_date": "2026-12-04",
+          "headline": "Macquarie joins IEA, Goldman and JPMorgan in forecasting a 2027 oil surplus as crude heads for a weekly loss",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        }
+      ],
+      "bear_case": "Low-cost Permian assets and capital returns may cushion it, and the stock's stability may reflect investors looking through near-term crude moves.",
+      "invalidation": "WTI rebounds, EIA reports show draws, or Diamondback-specific positive news on budgets or buybacks.",
+      "rank": 6
+    },
+    {
+      "ticker": "APA",
+      "company": "APA Corporation",
+      "sector": "Exploration & Production",
+      "direction": "NEUTRAL",
+      "model_direction": "DOWN",
+      "neutral_reason": "confidence 37 below 45",
+      "horizon": "1w",
+      "confidence": 37,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 28,
+        "source_quality": 45,
+        "recency": 66,
+        "agreement": 40,
+        "priced_in": 20,
+        "base": 41,
+        "independent_sources": 2
+      },
+      "price": 45.36,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": 0.35,
+        "5d": -1.61,
+        "1m": 1.96
+      },
+      "thesis": "This is a same-end-market read-through from crude-market news. As a smaller, more leveraged oil-weighted producer, APA is sensitive to the weekly crude decline and to surplus forecasts. The stock is down only about 1.6% over five days and up about 2% over a month, so it has not fully reflected crude weakness.",
+      "evidence": [
+        {
+          "item_id": "N001>APA",
+          "why": "Derived: Brent's roughly 4% weekly drop to $91.63 pressures APA's oil-sensitive cash flow.",
+          "url": "https://www.nationthailand.com/news/world/40074290",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-05",
+          "headline": "Brent dips 1.4% on Dec 4 after an unexpected fall in US jobs",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        },
+        {
+          "item_id": "N005>APA",
+          "why": "Derived: record US output and crude builds weigh on prices.",
+          "url": "https://www.nationthailand.com/news/world/40074244",
+          "source": "The Nation (Thailand)",
+          "published_date": "2026-12-04",
+          "headline": "Brent falls 2.5% on Dec 3 as US oil output hits a record",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        },
+        {
+          "item_id": "N006>APA",
+          "why": "Derived, low-quality source: consensus 2027 surplus forecasts add medium-term pressure.",
+          "url": "https://wisevoter.com/world/2026/12/04/oil-falls-toward-weekly-loss-global-glut",
+          "source": "Wisevoter",
+          "published_date": "2026-12-04",
+          "headline": "Macquarie joins IEA, Goldman and JPMorgan in forecasting a 2027 oil surplus as crude heads for a weekly loss",
+          "catalyst_type": "macro",
+          "sentiment": "negative",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "same_end_market",
+          "related_to": "XLE"
+        }
+      ],
+      "bear_case": "Brent near $90 is still high. These are secondary read-throughs with no APA-specific news, and geopolitical spikes could reverse crude quickly.",
+      "invalidation": "Crude rebounds on Hormuz or OPEC+ news, or APA-specific positive news on assets or returns.",
+      "rank": 7
+    },
+    {
+      "ticker": "AESI",
+      "company": "Atlas Energy Solutions",
+      "sector": "Oilfield Services (proppant)",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 35,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 25,
+        "source_quality": 45,
+        "recency": 37,
+        "agreement": 40,
+        "priced_in": 0,
+        "base": 35,
+        "independent_sources": 1
+      },
+      "price": 6.24,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -0.16,
+        "5d": 27.61,
+        "1m": -7.28
+      },
+      "thesis": "The rebound came from a quant-rating upgrade to only 'hold' plus a short squeeze, not from a fundamental change. The stock already jumped about 27.6% in five days, so the catalyst looks largely priced. Squeeze dynamics make direction unclear.",
+      "evidence": [
+        {
+          "item_id": "N011",
+          "why": "Zacks upgraded the stock from strong sell to hold, triggering a short squeeze in a stock down 70% since mid-May.",
+          "url": "https://www.fool.com/investing/2026/12/02/atlas-energy-solutions-stock-is-suddenly-on-fire-you-can-thank-the-short-sellers/",
+          "source": "The Motley Fool",
+          "published_date": "2026-12-02",
+          "headline": "Atlas Energy Solutions jumps after a rare double upgrade from Zacks triggers a short squeeze",
+          "catalyst_type": "analyst",
+          "sentiment": "positive",
+          "source_quality": "medium",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Squeeze-driven rallies often fade, and lower crude plus shale capex cuts (such as Chevron's US cuts) pressure proppant demand. That argues for downside rather than neutral.",
+      "invalidation": "Fundamental news such as contract wins or guidance changes, or a decisive break of the squeeze gains, would support a directional call.",
+      "rank": 8
+    },
+    {
+      "ticker": "SLB",
+      "company": "SLB (Schlumberger)",
+      "sector": "Oilfield Services",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1m",
+      "confidence": 33,
+      "signals": [
+        "read_through"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 20,
+        "source_quality": 55,
+        "recency": 29,
+        "agreement": 35,
+        "priced_in": 0,
+        "base": 33,
+        "independent_sources": 1
+      },
+      "price": 48.43,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -1.46,
+        "5d": -2.4,
+        "1m": -6.07
+      },
+      "thesis": "This is a supplier read-through: SLB serves ExxonMobil's Guyana and Permian developments, and XOM's $28-30bn capex and 10% production growth plan support service demand. However, XOM capex growth is only about 3% (per N008 on XOM, not cited here), and Chevron is cutting US shale spending. That is too weak to offset a falling crude tape; the stock is down about 6% over a month.",
+      "evidence": [
+        {
+          "item_id": "N012>SLB",
+          "why": "Derived supplier read-through: XOM's 2027 capex and production growth plan supports demand for SLB services.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/exxon-is-planning-to-push-oil-production-up-10-to-50-year-high",
+          "source": "Bloomberg",
+          "published_date": "2026-12-01",
+          "headline": "ExxonMobil plans to raise 2027 oil and gas output 10% to its highest level in at least 50 years",
+          "catalyst_type": "guidance",
+          "sentiment": "positive",
+          "source_quality": "high",
+          "surprise": "none",
+          "derived": true,
+          "relationship": "supplier",
+          "related_to": "XOM"
+        }
+      ],
+      "bear_case": "Falling crude and surplus forecasts could prompt broader E&P budget cuts beyond XOM, pressuring service pricing.",
+      "invalidation": "Peer 2027 budgets that are clearly higher or lower, an SLB-specific contract or guidance update, or a big crude move.",
+      "rank": 9
+    },
+    {
+      "ticker": "USO",
+      "company": "United States Oil Fund",
+      "sector": "Commodities (crude oil)",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1d",
+      "confidence": 32,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 20,
+        "source_quality": 25,
+        "recency": 61,
+        "agreement": 35,
+        "priced_in": 0,
+        "base": 32,
+        "independent_sources": 1
+      },
+      "price": 138.58,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -1.14,
+        "5d": 0.59,
+        "1m": -4.7
+      },
+      "thesis": "The only USO item is a low-quality recap of a 1.14% decline on US crude builds. The bearish inventory signal is real but backward-looking, and Hormuz-related risk premium keeps the outlook two-sided. USO is down about 4.7% over a month.",
+      "evidence": [
+        {
+          "item_id": "N007",
+          "why": "USO closed down 1.14% at $138.58 on Dec 4 as US crude stocks rose.",
+          "url": "https://www.riotimesonline.com/oil-markets-latam-friday-december-4-2026/",
+          "source": "The Rio Times",
+          "published_date": "2026-12-04",
+          "headline": "US Oil Fund falls 1.14% as rising US crude stocks outweigh Hormuz tension; YPF gains",
+          "catalyst_type": "macro",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Further inventory builds and surplus forecasts could extend crude's decline, arguing for a DOWN call.",
+      "invalidation": "Weekly EIA data showing successive large builds or draws, OPEC+ policy changes, or Hormuz supply disruptions.",
+      "rank": 10
+    },
+    {
+      "ticker": "TEN",
+      "company": "Tsakos Energy Navigation",
+      "sector": "Shipping (tankers)",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 28,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 15,
+        "source_quality": 20,
+        "recency": 78,
+        "agreement": 25,
+        "priced_in": 0,
+        "base": 28,
+        "independent_sources": 1
+      },
+      "price": 46.85,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": 1.32,
+        "5d": 1.1,
+        "1m": 0.11
+      },
+      "thesis": "A quant-rating upgrade from buy to strong-buy, reported by a low-quality source, is a weak catalyst. The stock is roughly flat over a month, apart from a 1.3% gain on the last day.",
+      "evidence": [
+        {
+          "item_id": "N002",
+          "why": "Wall Street Zen upgraded Tsakos from buy to strong-buy.",
+          "url": "https://www.dailypolitical.com/2026/12/05/equities-research-analysts-upgrades-for-december-5th-aaon-absi-acco-acr-adbe-agcc-agnt-aktx-alec-amgn.html",
+          "source": "Daily Political",
+          "published_date": "2026-12-05",
+          "headline": "Tsakos Energy Navigation upgraded to strong-buy by Wall Street Zen",
+          "catalyst_type": "analyst",
+          "sentiment": "positive",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Hormuz tanker incidents could lift tanker rates and push the stock higher. Alternatively, a crude glut could hit tanker demand.",
+      "invalidation": "Clear moves in tanker rates, escalation around Hormuz, or company fleet or charter announcements.",
+      "rank": 11
+    },
+    {
+      "ticker": "EC",
+      "company": "Ecopetrol S.A.",
+      "sector": "Integrated Oil & Gas (LatAm)",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1d",
+      "confidence": 27,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 10,
+        "source_quality": 25,
+        "recency": 61,
+        "agreement": 30,
+        "priced_in": 0,
+        "base": 27,
+        "independent_sources": 1
+      },
+      "price": 12.8,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -1.08,
+        "5d": -5.04,
+        "1m": -19.6
+      },
+      "thesis": "The only item is a low-quality daily price recap noting a 1.08% decline alongside weaker crude, with no company-specific catalyst. The stock is already down about 19.6% over a month.",
+      "evidence": [
+        {
+          "item_id": "N007",
+          "why": "Recap shows Ecopetrol fell 1.08% on Dec 4 as US crude stocks rose and USO declined.",
+          "url": "https://www.riotimesonline.com/oil-markets-latam-friday-december-4-2026/",
+          "source": "The Rio Times",
+          "published_date": "2026-12-04",
+          "headline": "US Oil Fund falls 1.14% as rising US crude stocks outweigh Hormuz tension; YPF gains",
+          "catalyst_type": "macro",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Continued crude weakness and the stock's steep downtrend could extend losses even without company news.",
+      "invalidation": "Company-specific news (governance, dividend, production) or a large crude move would warrant a directional view.",
+      "rank": 12
+    },
+    {
+      "ticker": "PBR",
+      "company": "Petróleo Brasileiro S.A. - Petrobras",
+      "sector": "Integrated Oil & Gas (LatAm)",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1d",
+      "confidence": 27,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 10,
+        "source_quality": 25,
+        "recency": 61,
+        "agreement": 30,
+        "priced_in": 0,
+        "base": 27,
+        "independent_sources": 1
+      },
+      "price": 16.49,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": 0.06,
+        "5d": -2.08,
+        "1m": -15.91
+      },
+      "thesis": "The only item is a low-quality price recap showing Petrobras roughly flat on Dec 4, with no company catalyst. The stock is down about 15.9% over a month, largely tracking crude.",
+      "evidence": [
+        {
+          "item_id": "N007",
+          "why": "Recap shows Petrobras up 0.06% on Dec 4 while USO fell on US crude builds.",
+          "url": "https://www.riotimesonline.com/oil-markets-latam-friday-december-4-2026/",
+          "source": "The Rio Times",
+          "published_date": "2026-12-04",
+          "headline": "US Oil Fund falls 1.14% as rising US crude stocks outweigh Hormuz tension; YPF gains",
+          "catalyst_type": "macro",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Ongoing crude weakness and the 2027 surplus narrative could keep pressure on the shares.",
+      "invalidation": "Company news on dividends, fuel pricing or capex, or a sharp crude move, would justify a directional call.",
+      "rank": 13
+    },
+    {
+      "ticker": "YPF",
+      "company": "YPF S.A.",
+      "sector": "Integrated Oil & Gas (LatAm)",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1d",
+      "confidence": 27,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 10,
+        "source_quality": 25,
+        "recency": 61,
+        "agreement": 30,
+        "priced_in": 0,
+        "base": 27,
+        "independent_sources": 1
+      },
+      "price": 33.25,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": 2.37,
+        "5d": 4.4,
+        "1m": -20.09
+      },
+      "thesis": "The only item is a low-quality price recap showing YPF up 2.37% on Dec 4 despite weaker crude, with no stated catalyst. The stock is up about 4.4% over five days but down about 20% over a month.",
+      "evidence": [
+        {
+          "item_id": "N007",
+          "why": "Recap shows YPF gained 2.37% on Dec 4 while USO fell.",
+          "url": "https://www.riotimesonline.com/oil-markets-latam-friday-december-4-2026/",
+          "source": "The Rio Times",
+          "published_date": "2026-12-04",
+          "headline": "US Oil Fund falls 1.14% as rising US crude stocks outweigh Hormuz tension; YPF gains",
+          "catalyst_type": "macro",
+          "sentiment": "neutral",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "Argentina macro or political news could drive large moves either way, independent of crude.",
+      "invalidation": "Argentine policy or FX news, or YPF-specific Vaca Muerta or export announcements.",
+      "rank": 14
+    },
+    {
+      "ticker": "RBNE",
+      "company": "Robin Energy Ltd.",
+      "sector": "Shipping (tankers)",
+      "direction": "NEUTRAL",
+      "model_direction": "NEUTRAL",
+      "neutral_reason": "evidence thin or mixed",
+      "horizon": "1w",
+      "confidence": 25,
+      "signals": [
+        "direct"
+      ],
+      "signal_notes": [],
+      "next_earnings": null,
+      "scores": {
+        "news_strength": 10,
+        "source_quality": 20,
+        "recency": 78,
+        "agreement": 20,
+        "priced_in": 0,
+        "base": 25,
+        "independent_sources": 1
+      },
+      "price": 1.57,
+      "price_as_of": "2026-12-04",
+      "recent_move_pct": {
+        "1d": -9.77,
+        "5d": -23.41,
+        "1m": -84.94
+      },
+      "thesis": "The only item is a low-quality report that a quant-rating service moved Robin Energy up to 'sell', which is still a negative rating. That is immaterial against the stock's roughly 85% one-month collapse.",
+      "evidence": [
+        {
+          "item_id": "N002",
+          "why": "Wall Street Zen upgraded Robin Energy to sell, a marginal change that remains a negative rating.",
+          "url": "https://www.dailypolitical.com/2026/12/05/equities-research-analysts-upgrades-for-december-5th-aaon-absi-acco-acr-adbe-agcc-agnt-aktx-alec-amgn.html",
+          "source": "Daily Political",
+          "published_date": "2026-12-05",
+          "headline": "Tsakos Energy Navigation upgraded to strong-buy by Wall Street Zen",
+          "catalyst_type": "analyst",
+          "sentiment": "positive",
+          "source_quality": "low",
+          "surprise": "none",
+          "derived": false,
+          "relationship": null,
+          "related_to": null
+        }
+      ],
+      "bear_case": "The severe downtrend, including -9.8% on the last day, may reflect dilution or financing issues not covered here and could continue.",
+      "invalidation": "Filings on offerings, reverse splits or fleet transactions, or a sustained reversal of the downtrend.",
+      "rank": 15
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Energy (diversified ETF)",
+      "direction": "DOWN",
+      "net_score": -48,
+      "tickers": 1,
+      "model_direction": null,
+      "rationale": ""
+    },
+    {
+      "sector": "Integrated Oil & Gas",
+      "direction": "UP",
+      "net_score": 25,
+      "tickers": 2,
+      "model_direction": "NEUTRAL",
+      "rationale": "Capex discipline, debt reduction and XOM's growth and buyback plan support the majors, offsetting lower crude. XOM looks relatively better positioned than CVX on the news."
+    },
+    {
+      "sector": "Exploration & Production",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 4,
+      "model_direction": "DOWN",
+      "rationale": "Oil-levered US producers are most exposed to the crude decline. The evidence is read-through only, so conviction is low."
+    },
+    {
+      "sector": "Oilfield Services (proppant)",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 1,
+      "model_direction": null,
+      "rationale": ""
+    },
+    {
+      "sector": "Oilfield Services",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 1,
+      "model_direction": "NEUTRAL",
+      "rationale": "XOM's growth plan helps, but low overall capex growth, Chevron's US shale cuts and falling crude limit demand upside. AESI's move is squeeze-driven."
+    },
+    {
+      "sector": "Commodities (crude oil)",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 1,
+      "model_direction": null,
+      "rationale": ""
+    },
+    {
+      "sector": "Shipping (tankers)",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 2,
+      "model_direction": null,
+      "rationale": ""
+    },
+    {
+      "sector": "Integrated Oil & Gas (LatAm)",
+      "direction": "NEUTRAL",
+      "net_score": 0,
+      "tickers": 3,
+      "model_direction": null,
+      "rationale": ""
+    }
+  ],
+  "track_record": {
+    "overall": {
+      "n": 0,
+      "hits": 0,
+      "hit_rate": null
+    },
+    "by_confidence_band": [
+      {
+        "band": "0-39",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      {
+        "band": "40-59",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      {
+        "band": "60-79",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      {
+        "band": "80-100",
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    ],
+    "by_direction": {
+      "UP": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "DOWN": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "NEUTRAL": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    },
+    "by_horizon": {
+      "1d": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "1w": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "1m": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    },
+    "by_signal": {
+      "direct": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "read_through": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "earnings_drift": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      },
+      "earnings_in_window": {
+        "n": 0,
+        "hits": 0,
+        "hit_rate": null
+      }
+    },
+    "open": 30,
+    "total": 30
+  },
+  "graded_this_run": [],
+  "stats": {
+    "items_pulled": 14,
+    "items_used": 13,
+    "predictions_logged": 15
+  },
+  "run_meta": {
+    "pull_log": {
+      "queries": 1,
+      "source": "claude_web_search",
+      "raw_items": 14,
+      "unique_items": 14
+    },
+    "organize_log": {
+      "sent_to_claude": 14,
+      "not_sent_over_cap": 0,
+      "missing_from_claude": 0,
+      "kept": 13,
+      "dropped": {
+        "duplicate of N005 (same December 3 oil p": 1
+      }
+    },
+    "readthrough_log": {
+      "proposed": 5,
+      "kept": 5,
+      "rejected": 0,
+      "tickers": [
+        "APA",
+        "DVN",
+        "FANG",
+        "OXY",
+        "SLB"
+      ]
+    },
+    "guardrail_removals": 0,
+    "usage": {
+      "calls": {
+        "perplexity": 0,
+        "claude": 4
+      },
+      "input_tokens": 261101,
+      "output_tokens": 23324,
+      "est_cost_usd": 1.6109,
+      "cap_usd": 3.0,
+      "entries": [
+        {
+          "service": "claude",
+          "step": "pull:all_categories (web search x10)",
+          "input_tokens": 242787,
+          "output_tokens": 8270,
+          "est_cost_usd": 1.23655,
+          "model": "claude-opus-5-5",
+          "web_searches": 10
+        },
+        {
+          "service": "claude",
+          "step": "organize",
+          "input_tokens": 4868,
+          "output_tokens": 4734,
+          "est_cost_usd": 0.11415,
+          "model": "claude-opus-5-5",
+          "stop_reason": "end_turn"
+        },
+        {
+          "service": "claude",
+          "step": "readthrough",
+          "input_tokens": 1986,
+          "output_tokens": 1379,
+          "est_cost_usd": 0.03552,
+          "model": "claude-opus-5-5",
+          "stop_reason": "end_turn"
+        },
+        {
+          "service": "claude",
+          "step": "rank_and_write",
+          "input_tokens": 11460,
+          "output_tokens": 8941,
+          "est_cost_usd": 0.22466,
+          "model": "claude-opus-5-5",
+          "stop_reason": "end_turn"
+        }
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-06T06:41:11+00:00"
+  }
+}

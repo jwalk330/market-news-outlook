@@ -3,3 +3,7 @@ date,topic,dry_run,service,step,input_tokens,output_tokens,est_cost_usd
 2026-12-06,ai-chips,False,claude,organize,6130,6104,0.1466
 2026-12-06,ai-chips,False,claude,readthrough,3221,1388,0.04064
 2026-12-06,ai-chips,False,claude,rank_and_write,13438,9057,0.23489
+2026-12-06,oil-and-energy,False,claude,pull:all_categories (web search x10),242787,8270,1.23655
+2026-12-06,oil-and-energy,False,claude,organize,4868,4734,0.11415
+2026-12-06,oil-and-energy,False,claude,readthrough,1986,1379,0.03552
+2026-12-06,oil-and-energy,False,claude,rank_and_write,11460,8941,0.22466

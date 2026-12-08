@@ -1,6 +1,16 @@
 {
   "reports": [
     {
+      "id": "2026-12-07-aapl-nvda-tsla",
+      "date": "2026-12-07",
+      "topic": "AAPL, NVDA, TSLA",
+      "dry_run": false,
+      "ups": 0,
+      "downs": 0,
+      "top_up": [],
+      "top_down": []
+    },
+    {
       "id": "2026-12-06-oil-and-energy",
       "date": "2026-12-06",
       "topic": "oil and energy",

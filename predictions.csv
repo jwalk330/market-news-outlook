@@ -32,3 +32,6 @@ id,date,topic,ticker,direction,horizon,confidence,entry_price,due_date,status,ex
 2026-12-06-aapl-nvda-tsla-TSLA,2026-12-06,aapl-nvda-tsla,TSLA,NEUTRAL,1w,50,410.65,2026-12-11,open,,,,,direct
 2026-12-06-aapl-nvda-tsla-AAPL,2026-12-06,aapl-nvda-tsla,AAPL,NEUTRAL,1w,36,345.87,2026-12-11,open,,,,,direct
 2026-12-06-aapl-nvda-tsla-NVDA,2026-12-06,aapl-nvda-tsla,NVDA,NEUTRAL,1m,35,138.81,2027-01-04,open,,,,,direct
+2026-12-07-aapl-nvda-tsla-AAPL,2026-12-07,aapl-nvda-tsla,AAPL,NEUTRAL,1w,34,349.46,2026-12-14,open,,,,,direct
+2026-12-07-aapl-nvda-tsla-TSLA,2026-12-07,aapl-nvda-tsla,TSLA,NEUTRAL,1w,34,368.12,2026-12-14,open,,,,,direct
+2026-12-07-aapl-nvda-tsla-NVDA,2026-12-07,aapl-nvda-tsla,NVDA,NEUTRAL,1w,31,130.87,2026-12-14,open,,,,,direct
